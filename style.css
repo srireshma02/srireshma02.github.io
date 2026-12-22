@@ -1,1 +1,117 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fa;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    background: #14243a;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background: #14243a;
+    color: white;
+    padding: 110px 8%;
+}
+
+.eyebrow {
+    color: #aabbd0;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background: #dce5ef;
+    color: #14243a;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section:not(.hero) {
+    padding: 65px 8%;
+}
+
+h2 {
+    color: #14243a;
+    margin-bottom: 22px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.item, .project {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    border: 1px solid #e1e6ed;
+    margin-bottom: 15px;
+}
+
+.project h3 {
+    color: #14243a;
+    margin-bottom: 8px;
+}
+
+.project a, #contact a {
+    color: #456b91;
+    text-decoration: none;
+}
+
+footer {
+    background: #14243a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav a {
+        margin: 0 12px 0 0;
+    }
+}
+
