@@ -2,1664 +2,1129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Sri Reshma Veerachamy | Academic Research Portfolio</title>
-
-<meta name="description" content="Academic and research portfolio of Sri Reshma Veerachamy, M.E. Computer Science and Engineering, with research interests in Artificial Intelligence, NLP, LLMs and Explainable AI.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<script src="https://unpkg.com/lucide@0.468.0"></script>
-
-<style>
-:root {
-  --burgundy: #641F38;
-  --wine: #80334F;
-  --rose: #B86B87;
-  --pink: #E9B8CA;
-  --blush: #F8E3EB;
-  --ivory: #FFF8FA;
-  --white: #FFFFFF;
-  --text: #30232A;
-  --muted: #71616A;
-  --border: #E9D8DF;
-  --heading: 'Cormorant Garamond', Georgia, serif;
-  --body: 'DM Sans', Arial, sans-serif;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
-body {
-  font-family: var(--body);
-  color: var(--text);
-  background: var(--ivory);
-  line-height: 1.7;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-button {
-  font: inherit;
-}
-
-.container {
-  width: min(1120px, 88%);
-  margin: auto;
-}
-
-h1, h2, h3 {
-  font-family: var(--heading);
-  line-height: 1.2;
-}
-
-h2 {
-  font-size: clamp(34px, 4vw, 46px);
-  color: var(--burgundy);
-}
-
-h3 {
-  font-size: 25px;
-  color: var(--burgundy);
-}
-
-p {
-  color: var(--muted);
-}
-
-.eyebrow {
-  color: var(--rose);
-  text-transform: uppercase;
-  letter-spacing: 2.2px;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.icon {
-  width: 19px;
-  height: 19px;
-  stroke-width: 1.8;
-}
-
-/* NAVIGATION */
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(255,248,250,.97);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-}
-
-.navbar {
-  min-height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.brand {
-  color: var(--burgundy);
-  font-family: var(--heading);
-  font-size: 28px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-nav {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-nav a {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 9px 11px;
-  border-radius: 6px;
-  color: var(--wine);
-  font-size: 12px;
-  font-weight: 600;
-  transition: background .2s, color .2s;
-}
-
-nav a:hover,
-nav a.active {
-  background: var(--blush);
-  color: var(--burgundy);
-}
-
-.menu-toggle {
-  display: none;
-  background: transparent;
-  border: 1px solid var(--border);
-  color: var(--burgundy);
-  padding: 9px;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-  background: var(--burgundy);
-  color: var(--white);
-  padding: 90px 0;
-}
-
-.hero-layout {
-  display: grid;
-  grid-template-columns: 1.55fr .8fr;
-  align-items: center;
-  gap: 65px;
-}
-
-.hero-inner {
-  min-width: 0;
-}
-
-.hero .eyebrow {
-  color: var(--pink);
-  margin-bottom: 18px;
-}
-
-.hero h1 {
-  font-size: clamp(56px, 7vw, 82px);
-  font-weight: 600;
-  color: var(--white);
-  letter-spacing: -.8px;
-}
-
-.hero h1 span {
-  color: var(--pink);
-}
-
-.hero-subtitle {
-  margin-top: 12px;
-  font-size: 19px;
-  color: var(--blush);
-  font-weight: 500;
-}
-
-.hero-description {
-  margin-top: 22px;
-  max-width: 720px;
-  color: #F1DDE5;
-  font-size: 15px;
-}
-
-.hero-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 30px;
-}
-
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  padding: 12px 20px;
-  border-radius: 5px;
-  font-size: 13px;
-  font-weight: 700;
-  transition: background .2s, transform .2s;
-}
-
-.button:hover {
-  transform: translateY(-2px);
-}
-
-.button-light {
-  background: var(--pink);
-  color: var(--burgundy);
-}
-
-.button-outline {
-  border: 1px solid #E9B8CA;
-  color: white;
-}
-
-.button-outline:hover {
-  background: rgba(255,255,255,.1);
-}
-
-.button-dark {
-  background: var(--burgundy);
-  color: white;
-}
-
-/* PROFILE PHOTOGRAPH */
-
-.hero-profile {
-  text-align: center;
-  justify-self: center;
-}
-
-.profile-photo-frame {
-  position: relative;
-  width: 285px;
-  height: 285px;
-  padding: 8px;
-  border-radius: 50%;
-  border: 2px solid var(--pink);
-  box-shadow:
-    0 0 0 7px rgba(233,184,202,.13),
-    0 16px 45px rgba(0,0,0,.20);
-  background: rgba(255,255,255,.08);
-  transition: transform .35s ease;
-}
-
-.profile-photo-frame:hover {
-  transform: translateY(-5px);
-}
-
-.profile-photo-frame img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
-  border-radius: 50%;
-  border: 3px solid rgba(255,255,255,.65);
-}
-
-.profile-caption {
-  margin-top: 25px;
-  color: var(--white);
-  font-family: var(--heading);
-  font-size: 27px;
-  font-weight: 600;
-}
-
-.profile-role {
-  color: var(--pink);
-  font-size: 12px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  margin-top: 3px;
-}
-
-/* RESEARCH QUOTATION */
-
-.research-quote {
-  margin-top: 27px;
-  padding: 13px 18px;
-  border-left: 3px solid var(--pink);
-  background: rgba(255,255,255,.055);
-  border-radius: 0 4px 4px 0;
-}
-
-.research-quote p {
-  color: var(--blush);
-  font-family: var(--heading);
-  font-size: 23px;
-  font-style: italic;
-  line-height: 1.35;
-}
-
-.research-quote span {
-  display: block;
-  margin-top: 7px;
-  color: var(--pink);
-  font-size: 10px;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
-
-/* CONTENT SECTIONS */
-
-section.content-section {
-  padding: 72px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.section-header {
-  margin-bottom: 28px;
-}
-
-.section-header .eyebrow {
-  margin-bottom: 6px;
-}
-
-/* ABOUT */
-
-.about-layout {
-  display: grid;
-  grid-template-columns: 1.7fr 1fr;
-  gap: 35px;
-}
-
-.about-text p {
-  margin-bottom: 15px;
-  font-size: 15px;
-}
-
-.profile-details {
-  padding: 24px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-top: 4px solid var(--rose);
-  border-radius: 5px;
-}
-
-.profile-details h3 {
-  font-size: 22px;
-  margin-bottom: 14px;
-}
-
-.detail {
-  padding: 10px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.detail:last-child {
-  border-bottom: 0;
-}
-
-.detail strong {
-  display: block;
-  font-size: 11px;
-  letter-spacing: 1px;
-  color: var(--rose);
-  text-transform: uppercase;
-}
-
-.detail span {
-  font-size: 13px;
-  color: var(--text);
-  overflow-wrap: anywhere;
-}
-
-/* RESEARCH AREAS */
-
-.research-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
-}
-
-.research-item {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 18px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  color: var(--wine);
-  font-size: 14px;
-  font-weight: 600;
-  transition: border-color .2s, transform .2s;
-}
-
-.research-item:hover {
-  border-color: var(--rose);
-  transform: translateY(-3px);
-}
-
-.research-item svg {
-  color: var(--rose);
-  flex-shrink: 0;
-}
-
-/* PROJECTS */
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.project-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  padding: 25px;
-  display: flex;
-  flex-direction: column;
-  transition: border-color .2s, box-shadow .2s;
-}
-
-.project-card:hover {
-  border-color: var(--rose);
-  box-shadow: 0 8px 24px rgba(100,31,56,.07);
-}
-
-.project-number {
-  color: var(--rose);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-}
-
-.project-card h3 {
-  margin-bottom: 12px;
-  font-size: 25px;
-}
-
-.project-card p {
-  font-size: 13px;
-  margin-bottom: 14px;
-}
-
-.project-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin-top: auto;
-  padding-top: 10px;
-}
-
-.project-meta span {
-  font-size: 11px;
-  padding: 5px 9px;
-  background: var(--blush);
-  color: var(--burgundy);
-  border-radius: 3px;
-  font-weight: 600;
-}
-
-.project-status {
-  margin-top: 17px;
-  padding-top: 12px;
-  border-top: 1px solid var(--border);
-  color: var(--wine);
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.project-links {
-  margin-top: 12px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.project-links a {
-  font-size: 12px;
-  color: var(--wine);
-  font-weight: 700;
-}
-
-.project-links a:hover {
-  text-decoration: underline;
-}
-
-/* PUBLICATIONS */
-
-.publication-list {
-  display: grid;
-  gap: 15px;
-}
-
-.publication {
-  padding: 22px 24px;
-  background: var(--white);
-  border-left: 4px solid var(--rose);
-  border-top: 1px solid var(--border);
-  border-right: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-.publication .year {
-  color: var(--rose);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-
-.publication h3 {
-  font-size: 23px;
-  margin: 5px 0;
-}
-
-.publication p {
-  font-size: 13px;
-}
-
-/* EDUCATION */
-
-.education-list {
-  display: grid;
-  gap: 16px;
-}
-
-.education-card {
-  display: flex;
-  gap: 18px;
-  align-items: flex-start;
-  padding: 23px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 5px;
-}
-
-.education-icon {
-  color: var(--rose);
-  background: var(--blush);
-  padding: 12px;
-  border-radius: 5px;
-}
-
-.education-card h3 {
-  margin-bottom: 5px;
-}
-
-.education-card p {
-  font-size: 13px;
-}
-
-/* EXPERIENCE */
-
-.experience-card {
-  padding: 24px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  margin-bottom: 15px;
-}
-
-.experience-card h3 {
-  margin-bottom: 5px;
-}
-
-.experience-card .role {
-  color: var(--wine);
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.experience-card p {
-  font-size: 13px;
-  margin-top: 8px;
-}
-
-/* LANGUAGES */
-
-.language-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-
-.language-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--rose);
-  border-radius: 5px;
-  padding: 23px;
-  transition: transform .25s, box-shadow .25s;
-}
-
-.language-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 22px rgba(100,31,56,.07);
-}
-
-.language-card .language-icon {
-  color: var(--rose);
-  margin-bottom: 12px;
-}
-
-.language-card h3 {
-  font-size: 24px;
-  margin-bottom: 5px;
-}
-
-.language-card p {
-  font-size: 13px;
-}
-
-.language-level {
-  display: inline-block;
-  margin-top: 13px;
-  padding: 5px 10px;
-  background: var(--blush);
-  color: var(--burgundy);
-  border-radius: 3px;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .5px;
-}
-
-/* CV */
-
-.cv-panel {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  padding: 30px;
-  background: var(--blush);
-  border: 1px solid var(--border);
-  border-radius: 5px;
-}
-
-.cv-panel h3 {
-  font-size: 28px;
-}
-
-.cv-panel p {
-  font-size: 13px;
-}
-
-/* CONTACT */
-
-.contact-panel {
-  background: var(--burgundy);
-  color: white;
-  text-align: center;
-  padding: 55px 25px;
-  border-radius: 5px;
-}
-
-.contact-panel h2 {
-  color: white;
-}
-
-.contact-panel p {
-  color: var(--blush);
-  max-width: 620px;
-  margin: 12px auto 22px;
-  font-size: 14px;
-}
-
-.contact-panel .hero-links {
-  justify-content: center;
-}
-
-/* FOOTER */
-
-footer {
-  background: #3C1527;
-  color: var(--blush);
-  padding: 28px 0;
-}
-
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-}
-
-footer p {
-  color: var(--blush);
-  font-size: 12px;
-}
-
-.footer-brand {
-  font-family: var(--heading);
-  font-size: 24px;
-  font-weight: 700;
-}
-
-/* ANIMATION */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(14px);
-  transition: opacity .6s ease, transform .6s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* BACK TO TOP */
-
-#backToTop {
-  position: fixed;
-  bottom: 28px;
-  right: 28px;
-  width: 44px;
-  height: 44px;
-  border: none;
-  border-radius: 50%;
-  background: var(--burgundy);
-  color: white;
-  font-size: 22px;
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(10px);
-  transition: all .3s ease;
-  z-index: 999;
-}
-
-#backToTop.show {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-#backToTop:hover {
-  background: var(--rose);
-  transform: translateY(-3px);
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 1050px) {
-  nav a {
-    padding: 8px;
-    font-size: 11px;
-  }
-
-  .hero-layout {
-    gap: 35px;
-  }
-
-  .profile-photo-frame {
-    width: 245px;
-    height: 245px;
-  }
-}
-
-@media (max-width: 900px) {
-  .menu-toggle {
-    display: inline-flex;
-  }
-
-  .navbar {
-    flex-wrap: wrap;
-  }
-
-  nav {
-    display: none;
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-    padding: 8px 0 14px;
-  }
-
-  nav.open {
-    display: flex;
-  }
-
-  nav a {
-    padding: 11px;
-    font-size: 12px;
-  }
-
-  .hero-layout {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .hero-profile {
-    grid-row: 1;
-  }
-
-  .hero-inner {
-    text-align: center;
-  }
-
-  .hero-description {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .hero-links {
-    justify-content: center;
-  }
-
-  .research-quote {
-    text-align: left;
-  }
-
-  .about-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .research-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 620px) {
-  .container {
-    width: 90%;
-  }
-
-  .hero {
-    padding: 65px 0;
-  }
-
-  .hero h1 {
-    font-size: 58px;
-  }
-
-  .profile-photo-frame {
-    width: 215px;
-    height: 215px;
-  }
-
-  .project-grid,
-  .research-grid,
-  .language-grid {
-    grid-template-columns: 1fr;
-  }
-
-  section.content-section {
-    padding: 48px 0;
-  }
-
-  .cv-panel,
-  .footer-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .education-card {
-    padding: 17px;
-  }
-
-  #backToTop {
-    right: 18px;
-    bottom: 18px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sri Reshma V. | Academic Research Portfolio</title>
+
+  <meta name="description" content="Academic research portfolio of Sri Reshma V., M.E. Computer Science and Engineering, with research interests in Artificial Intelligence, NLP, Explainable AI and Large Language Models.">
+
+  <meta name="author" content="Sri Reshma V.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #fbfaf9;
+      --surface: #ffffff;
+      --surface-soft: #f5f0f1;
+      --primary: #805c6b;
+      --primary-dark: #624453;
+      --accent: #b28d9c;
+      --text: #29252a;
+      --muted: #777078;
+      --border: #e9e1e4;
+      --max-width: 1120px;
+      --shadow: 0 10px 35px rgba(70, 43, 57, 0.06);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(90%, var(--max-width));
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(251, 250, 249, 0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: "Playfair Display", serif;
+      font-size: 23px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 105px 0 95px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.45fr 0.75fr;
+      align-items: center;
+      gap: 80px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(42px, 6vw, 66px);
+      line-height: 1.13;
+      font-weight: 600;
+      letter-spacing: -1.5px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-subtitle {
+      font-size: 19px;
+      color: var(--primary-dark);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 610px;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 12px 23px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--primary);
+      transition: 0.2s ease;
+    }
+
+    .button-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .button-primary:hover {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+    }
+
+    .button-outline {
+      color: var(--primary);
+      background: transparent;
+    }
+
+    .button-outline:hover {
+      background: var(--surface-soft);
+    }
+
+    .profile-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-frame {
+      width: 290px;
+      height: 350px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 9px;
+      border-radius: 7px;
+      box-shadow: var(--shadow);
+    }
+
+    .profile-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 4px;
+      display: block;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 38px;
+    }
+
+    .section-label {
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 9px;
+    }
+
+    .section-heading h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .section-description {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 680px;
+      margin-top: 12px;
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 17px;
+    }
+
+    .about-details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 27px;
+      box-shadow: var(--shadow);
+    }
+
+    .detail-item {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .detail-item:last-child {
+      border-bottom: none;
+    }
+
+    .detail-item small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .detail-item strong {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* RESEARCH INTERESTS */
+
+    .research-section {
+      background: var(--surface-soft);
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .research-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 26px;
+      min-height: 155px;
+    }
+
+    .research-card h3 {
+      font-size: 16px;
+      color: var(--primary-dark);
+      margin-bottom: 9px;
+    }
+
+    .research-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 29px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .project-category {
+      color: var(--primary);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .project-card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 22px;
+      line-height: 1.35;
+      margin-bottom: 13px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 20px;
+    }
+
+    .tag {
+      background: var(--surface-soft);
+      color: var(--primary-dark);
+      padding: 5px 10px;
+      border-radius: 3px;
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    .project-link {
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: auto;
+    }
+
+    .project-link:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    /* PUBLICATIONS */
+
+    .publications-section {
+      background: var(--surface-soft);
+    }
+
+    .publication-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .publication {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 25px 28px;
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 22px;
+    }
+
+    .publication-year {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .publication h3 {
+      font-size: 16px;
+      margin-bottom: 7px;
+    }
+
+    .publication p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .publication-status {
+      display: inline-block;
+      color: var(--primary-dark);
+      background: var(--surface-soft);
+      border-radius: 3px;
+      padding: 4px 9px;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    /* EDUCATION */
+
+    .education-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      padding: 30px;
+      border-radius: 5px;
+      box-shadow: var(--shadow);
+    }
+
+    .education-card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 23px;
+      margin-bottom: 6px;
+    }
+
+    .education-institution {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .education-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+      background: var(--surface-soft);
+    }
+
+    .contact-content {
+      max-width: 720px;
+    }
+
+    .contact-content > p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 25px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contact-link {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 12px 18px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      transition: 0.2s ease;
+    }
+
+    .contact-link:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 25px 0;
+      background: var(--background);
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 15px;
+      }
+
+      .hero-content {
+        gap: 40px;
+      }
+
+      .research-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 5px;
+        gap: 20px;
+      }
+
+      .nav-links a {
+        white-space: nowrap;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .hero-text {
+        order: 2;
+      }
+
+      .profile-wrapper {
+        order: 1;
+        justify-content: flex-start;
+      }
+
+      .profile-frame {
+        width: 220px;
+        height: 265px;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .about-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .research-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .publication {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .section-heading h2 {
+        font-size: 30px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="container navbar">
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">Sri Reshma V.</a>
 
-    <a href="#home" class="brand">SRV</a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <button class="menu-toggle"
-      aria-label="Toggle navigation"
-      aria-expanded="false"
-      aria-controls="main-nav">
-      <i data-lucide="menu"></i>
-    </button>
+  <main>
 
-    <nav id="main-nav">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
 
-      <a href="#home"><i data-lucide="house"></i> Home</a>
-      <a href="#about"><i data-lucide="user-round"></i> About</a>
-      <a href="#research"><i data-lucide="brain"></i> Research</a>
-      <a href="#projects"><i data-lucide="folder"></i> Projects</a>
-      <a href="#publications"><i data-lucide="book-open"></i> Publications</a>
-      <a href="#experience"><i data-lucide="briefcase-business"></i> Experience</a>
-      <a href="#education"><i data-lucide="graduation-cap"></i> Education</a>
-      <a href="#contact"><i data-lucide="mail"></i> Contact</a>
+          <div class="hero-text">
+            <span class="eyebrow">Academic Research Portfolio</span>
 
-    </nav>
-  </div>
-</header>
+            <h1>
+              Hello, I'm<br>
+              <span>Sri Reshma V.</span>
+            </h1>
 
-<main>
+            <p class="hero-subtitle">
+              M.E. Computer Science and Engineering
+            </p>
 
-<!-- HERO -->
+            <p class="hero-description">
+              AI Research Enthusiast | Natural Language Processing |
+              Explainable AI | Large Language Models
+            </p>
 
-<section class="hero" id="home">
-  <div class="container">
+            <p class="hero-description">
+              My academic interests centre on developing intelligent,
+              explainable, and human-centred AI systems, with an emphasis
+              on language technologies and emerging applications of AI.
+            </p>
 
-    <div class="hero-layout">
+            <div class="hero-buttons">
+              <a href="#projects" class="button button-primary">
+                Explore Research
+              </a>
 
-      <div class="hero-inner">
+              <a href="CV.pdf" class="button button-outline" target="_blank">
+                View Academic CV
+              </a>
+            </div>
+          </div>
 
-        <p class="eyebrow">
-          Academic & Research Portfolio
-        </p>
+          <div class="profile-wrapper">
+            <div class="profile-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Sri Reshma V."
+              >
+            </div>
+          </div>
 
-        <h1>Sri Reshma Veerachamy</h1>
+        </div>
+      </div>
+    </section>
 
-        <p class="hero-subtitle">
-          M.E. Computer Science and Engineering
-        </p>
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
 
-        <p class="hero-description">
-          Aspiring PhD researcher with interests in Artificial
-          Intelligence, Natural Language Processing, Large
-          Language Models and Explainable AI. My academic
-          work explores intelligent systems and their
-          applications across software engineering,
-          language technologies and healthcare.
-        </p>
+        <div class="section-heading">
+          <p class="section-label">Introduction</p>
+          <h2>About Me</h2>
+        </div>
 
-        <div class="research-quote">
-          <p>
-            “Stay curious. Question deeply, explore boldly,
-            and never stop learning.”
+        <div class="about-grid">
+
+          <div class="about-text">
+            <p>
+              I am a postgraduate student pursuing a Master of Engineering
+              in Computer Science and Engineering at Thiagarajar College
+              of Engineering, India.
+            </p>
+
+            <p>
+              My research interests span Artificial Intelligence,
+              Natural Language Processing, Large Language Models,
+              Generative AI, and Explainable AI. I am particularly
+              interested in exploring how intelligent systems can be
+              made more transparent, reliable, and useful in real-world
+              applications.
+            </p>
+
+            <p>
+              My academic work includes research-oriented projects
+              involving language technologies, healthcare-related text
+              analysis, sign language recognition, and AI-assisted
+              software engineering.
+            </p>
+
+            <p>
+              I am interested in pursuing doctoral research that
+              contributes to responsible and human-centred AI systems.
+            </p>
+          </div>
+
+          <div class="about-details">
+
+            <div class="detail-item">
+              <small>Current Degree</small>
+              <strong>M.E. Computer Science and Engineering</strong>
+            </div>
+
+            <div class="detail-item">
+              <small>Institution</small>
+              <strong>Thiagarajar College of Engineering</strong>
+            </div>
+
+            <div class="detail-item">
+              <small>Expected Completion</small>
+              <strong>May 2027</strong>
+            </div>
+
+            <div class="detail-item">
+              <small>Current CGPA</small>
+              <strong>9.35 / 10</strong>
+            </div>
+
+            <div class="detail-item">
+              <small>Research Focus</small>
+              <strong>Artificial Intelligence and NLP</strong>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH INTERESTS -->
+    <section class="research-section" id="research">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">Academic Focus</p>
+          <h2>Research Interests</h2>
+          <p class="section-description">
+            Areas I am interested in exploring through research,
+            experimentation, and interdisciplinary collaboration.
           </p>
-          <span>A personal research philosophy</span>
         </div>
 
-        <div class="hero-links">
+        <div class="research-grid">
 
-          <a href="#projects" class="button button-light">
-            <i data-lucide="folder-open"></i>
-            View Research
-          </a>
+          <div class="research-card">
+            <h3>Artificial Intelligence</h3>
+            <p>
+              Intelligent systems, applied AI, and computational
+              approaches to real-world problems.
+            </p>
+          </div>
 
-          <a href="CV.pdf" target="_blank"
-            rel="noopener" class="button button-outline">
-            <i data-lucide="file-text"></i>
-            Academic CV
-          </a>
+          <div class="research-card">
+            <h3>Natural Language Processing</h3>
+            <p>
+              Language understanding, text mining, information extraction,
+              and multilingual language technologies.
+            </p>
+          </div>
+
+          <div class="research-card">
+            <h3>Large Language Models</h3>
+            <p>
+              LLM-based applications, retrieval-augmented generation,
+              and language model evaluation.
+            </p>
+          </div>
+
+          <div class="research-card">
+            <h3>Explainable AI</h3>
+            <p>
+              Transparent, interpretable, and trustworthy approaches
+              to artificial intelligence.
+            </p>
+          </div>
+
+          <div class="research-card">
+            <h3>Multi-Agent AI</h3>
+            <p>
+              Collaborative intelligent agents, agent-based reasoning,
+              and multi-agent architectures.
+            </p>
+          </div>
+
+          <div class="research-card">
+            <h3>AI for Healthcare</h3>
+            <p>
+              Human-centred AI applications, healthcare-related
+              text analysis, and responsible AI.
+            </p>
+          </div>
 
         </div>
-
       </div>
+    </section>
 
-      <div class="hero-profile">
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
 
-        <div class="profile-photo-frame">
-          <img
-            src="assets/profile.jpg"
-            alt="Professional profile photograph of Sri Reshma Veerachamy">
+        <div class="section-heading">
+          <p class="section-label">Research and Development</p>
+          <h2>Selected Projects</h2>
+          <p class="section-description">
+            Selected academic projects demonstrating my work across
+            AI, NLP, language technologies, and software engineering.
+          </p>
         </div>
 
-        <p class="profile-caption">Sri Reshma V</p>
-        <p class="profile-role">Aspiring Researcher</p>
+        <div class="projects-grid">
 
+          <article class="project-card">
+            <span class="project-category">AI · RAG · Software Engineering</span>
+
+            <h3>
+              Explainable Multi-Agent RAG Framework for Agile Software
+              Effort Estimation
+            </h3>
+
+            <p>
+              A research-oriented framework exploring the use of
+              multi-agent architectures, retrieval-augmented generation,
+              and explainability for software effort estimation.
+            </p>
+
+            <div class="tag-list">
+              <span class="tag">Multi-Agent AI</span>
+              <span class="tag">RAG</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">Explainable AI</span>
+            </div>
+
+            <a href="projects/multi-agent-rag.md" class="project-link">
+              View Project Details →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <span class="project-category">NLP · Healthcare Text Mining</span>
+
+            <h3>
+              Reddit Pharmacovigilance: Mining Potential Adverse Drug
+              Event Signals
+            </h3>
+
+            <p>
+              An NLP-based study investigating patient-generated online
+              discussions to identify potential adverse drug event
+              signals and support pharmacovigilance research.
+            </p>
+
+            <div class="tag-list">
+              <span class="tag">NLP</span>
+              <span class="tag">Text Mining</span>
+              <span class="tag">Pharmacovigilance</span>
+              <span class="tag">Healthcare AI</span>
+            </div>
+
+            <a href="projects/pharmacovigilance.md" class="project-link">
+              View Project Details →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <span class="project-category">Computer Vision · Deep Learning</span>
+
+            <h3>
+              Live Sign Language Recognition
+            </h3>
+
+            <p>
+              A project exploring live Indian Sign Language recognition
+              using deep learning approaches, including CNN and BiLSTM,
+              with language-processing components.
+            </p>
+
+            <div class="tag-list">
+              <span class="tag">CNN</span>
+              <span class="tag">BiLSTM</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Accessibility</span>
+            </div>
+
+            <a href="projects/sign-language.md" class="project-link">
+              View Project Details →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <span class="project-category">AI · Mental Wellbeing</span>
+
+            <h3>
+              AI Chatbots for Mental Wellbeing
+            </h3>
+
+            <p>
+              A literature survey examining the role of AI-powered
+              conversational systems in mental wellbeing, including
+              their applications, opportunities, and limitations.
+            </p>
+
+            <div class="tag-list">
+              <span class="tag">Conversational AI</span>
+              <span class="tag">Chatbots</span>
+              <span class="tag">Mental Wellbeing</span>
+              <span class="tag">Literature Survey</span>
+            </div>
+
+            <a href="projects/mental-wellbeing.md" class="project-link">
+              View Project Details →
+            </a>
+          </article>
+
+        </div>
       </div>
+    </section>
 
-    </div>
-  </div>
-</section>
+    <!-- PUBLICATIONS -->
+    <section class="publications-section" id="publications">
+      <div class="container">
 
-<!-- ABOUT -->
+        <div class="section-heading">
+          <p class="section-label">Academic Contributions</p>
+          <h2>Publications and Conferences</h2>
+          <p class="section-description">
+            Selected research contributions and conference participation.
+          </p>
+        </div>
 
-<section class="content-section reveal" id="about">
-  <div class="container">
+        <div class="publication-list">
 
-    <div class="section-header">
-      <p class="eyebrow">01 / Profile</p>
-      <h2>About Me</h2>
-    </div>
+          <article class="publication">
+            <div class="publication-year">2026</div>
 
-    <div class="about-layout">
+            <div>
+              <h3>
+                Reddit Pharmacovigilance: Mining Potential Adverse Drug
+                Event Signals
+              </h3>
 
-      <div class="about-text">
+              <p>
+                ICE2CPT 2026
+              </p>
+
+              <span class="publication-status">
+                Accepted and presented
+              </span>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="publication-year">2026</div>
+
+            <div>
+              <h3>
+                Live Sign Language Recognition Using CNN, BiLSTM and NLP
+              </h3>
+
+              <p>
+                ICONCEPT 2026
+              </p>
+
+              <span class="publication-status">
+                Accepted and presented
+              </span>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="publication-year">2026</div>
+
+            <div>
+              <h3>
+                Explainable Multi-Agent RAG Framework for Agile
+                Software Effort Estimation
+              </h3>
+
+              <p>
+                CARE 2026
+              </p>
+
+              <span class="publication-status">
+                Accepted
+              </span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">Academic Background</p>
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+
+          <h3>
+            Master of Engineering in Computer Science and Engineering
+          </h3>
+
+          <p class="education-institution">
+            Thiagarajar College of Engineering, Madurai, India
+          </p>
+
+          <p>
+            Expected Completion: May 2027
+          </p>
+
+          <p>
+            Current CGPA: 9.35 / 10
+          </p>
+
+          <p>
+            Medium of Instruction: English
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">Get in Touch</p>
+          <h2>Contact</h2>
+        </div>
+
+        <div class="contact-content">
+
+          <p>
+            I welcome opportunities for academic collaboration,
+            research discussions, and prospective doctoral research
+            supervision.
+          </p>
+
+          <div class="contact-links">
+
+            <a
+              href="mailto:srireshmaveerachamy@gmail.com"
+              class="contact-link"
+            >
+              Email
+            </a>
+
+            <a
+              href="https://github.com/srireshma02"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="CV.pdf"
+              target="_blank"
+              class="contact-link"
+            >
+              Academic CV
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+
+        <p>© 2026 Sri Reshma V. All rights reserved.</p>
 
         <p>
-          I am pursuing a Master of Engineering in Computer
-          Science and Engineering at Thiagarajar College
-          of Engineering, India, with expected completion
-          in May 2027.
-        </p>
-
-        <p>
-          My research interests include Artificial Intelligence,
-          Natural Language Processing, Large Language Models,
-          Explainable AI and Multi-Agent Systems.
-        </p>
-
-        <p>
-          My academic projects explore applications of
-          language models, retrieval-augmented generation,
-          deep learning and NLP in areas including software
-          effort estimation, pharmacovigilance and sign
-          language recognition.
-        </p>
-
-        <p>
-          I also bring professional experience in software
-          testing and Agile product development. I am
-          interested in pursuing doctoral research that
-          contributes to reliable, interpretable and
-          human-centred AI systems.
+          Academic Research Portfolio
         </p>
 
       </div>
-
-      <aside class="profile-details">
-
-        <h3>Academic Profile</h3>
-
-        <div class="detail">
-          <strong>Current Degree</strong>
-          <span>M.E. Computer Science and Engineering</span>
-        </div>
-
-        <div class="detail">
-          <strong>Institution</strong>
-          <span>Thiagarajar College of Engineering</span>
-        </div>
-
-        <div class="detail">
-          <strong>Expected Completion</strong>
-          <span>May 2027</span>
-        </div>
-
-        <div class="detail">
-          <strong>CGPA</strong>
-          <span>9.35 / 10</span>
-        </div>
-
-        <div class="detail">
-          <strong>Research Direction</strong>
-          <span>Artificial Intelligence and NLP</span>
-        </div>
-
-      </aside>
-
     </div>
-  </div>
-</section>
-
-<!-- RESEARCH -->
-
-<section class="content-section reveal" id="research">
-  <div class="container">
-
-    <div class="section-header">
-      <p class="eyebrow">02 / Research Focus</p>
-      <h2>Research Interests</h2>
-    </div>
-
-    <div class="research-grid">
-
-      <div class="research-item">
-        <i data-lucide="brain"></i>
-        Artificial Intelligence
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="languages"></i>
-        Natural Language Processing
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="bot"></i>
-        Large Language Models
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="lightbulb"></i>
-        Explainable AI
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="network"></i>
-        Multi-Agent Systems
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="database"></i>
-        Retrieval-Augmented Generation
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="heart-pulse"></i>
-        AI for Healthcare
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="code"></i>
-        AI in Software Engineering
-      </div>
-
-      <div class="research-item">
-        <i data-lucide="users"></i>
-        Human-Centred AI
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-
-<section class="content-section reveal" id="projects">
-  <div class="container">
-
-    <div class="section-header">
-      <p class="eyebrow">03 / Selected Academic Work</p>
-      <h2>Research Projects</h2>
-    </div>
-
-    <div class="project-grid">
-
-      <article class="project-card">
-
-        <p class="project-number">PROJECT 01</p>
-
-        <h3>
-          Explainable Multi-Agent RAG Framework for
-          Agile Software Effort Estimation
-        </h3>
-
-        <p>
-          Developed a research framework exploring
-          retrieval-augmented generation and multi-agent
-          reasoning for software effort estimation using
-          historical project information.
-        </p>
-
-        <div class="project-meta">
-          <span>Python</span>
-          <span>RAG</span>
-          <span>Llama 3.2</span>
-          <span>TF-IDF</span>
-        </div>
-
-        <div class="project-status">
-          CARE 2026 — Accepted
-        </div>
-
-        <div class="project-links">
-          <a href="projects/agile-rag/README.md">
-            Project documentation →
-          </a>
-        </div>
-
-      </article>
-
-      <article class="project-card">
-
-        <p class="project-number">PROJECT 02</p>
-
-        <h3>
-          Reddit Pharmacovigilance: Mining Unreported
-          Drug Side-Effect Signals from Patient Communities
-        </h3>
-
-        <p>
-          Investigated NLP-based methods for identifying
-          potential adverse drug event signals from
-          patient-generated online discussions and
-          comparing findings with established reports.
-        </p>
-
-        <div class="project-meta">
-          <span>NLP</span>
-          <span>SciBERT</span>
-          <span>LLaMA</span>
-          <span>FAERS</span>
-        </div>
-
-        <div class="project-status">
-          ICE2CPT 2026 — Accepted and presented
-        </div>
-
-        <div class="project-links">
-          <a href="projects/reddit-pharmacovigilance/README.md">
-            Project documentation →
-          </a>
-        </div>
-
-      </article>
-
-      <article class="project-card">
-
-        <p class="project-number">PROJECT 03</p>
-
-        <h3>
-          Live Sign Language Recognition Using
-          CNN, BiLSTM and NLP
-        </h3>
-
-        <p>
-          Developed a computer vision and sequence
-          modelling approach for Indian Sign Language
-          recognition, combining visual feature extraction
-          and language processing.
-        </p>
-
-        <div class="project-meta">
-          <span>CNN</span>
-          <span>BiLSTM</span>
-          <span>MediaPipe</span>
-          <span>CTC</span>
-        </div>
-
-        <div class="project-status">
-          ICONCEPT 2026 — Accepted and presented
-        </div>
-
-        <div class="project-links">
-          <a href="projects/sign-language-recognition/README.md">
-            Project documentation →
-          </a>
-        </div>
-
-      </article>
-
-      <article class="project-card">
-
-        <p class="project-number">PROJECT 04</p>
-
-        <h3>
-          AI-Powered Conversational Chatbots
-          for Mental Wellbeing
-        </h3>
-
-        <p>
-          A literature survey examining conversational
-          AI for mental wellbeing, including multimodal
-          emotion recognition, voice interaction,
-          privacy and ethical considerations.
-        </p>
-
-        <div class="project-meta">
-          <span>Conversational AI</span>
-          <span>LLMs</span>
-          <span>Healthcare AI</span>
-        </div>
-
-        <div class="project-status">
-          Manuscript submitted
-        </div>
-
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- PUBLICATIONS -->
-
-<section class="content-section reveal" id="publications">
-  <div class="container">
-
-    <div class="section-header">
-      <p class="eyebrow">04 / Academic Contributions</p>
-      <h2>Publications & Conferences</h2>
-    </div>
-
-    <div class="publication-list">
-
-      <article class="publication">
-        <p class="year">2026 · ICE2CPT</p>
-        <h3>
-          Reddit Pharmacovigilance: Mining Unreported
-          Drug Side-Effect Signals from Patient Communities
-        </h3>
-        <p>Accepted and presented.</p>
-      </article>
-
-      <article class="publication">
-        <p class="year">2026 · ICONCEPT</p>
-        <h3>
-          Live Sign Language Recognition Using
-          CNN, BiLSTM and NLP for Indian Sign Language
-        </h3>
-        <p>Accepted and presented.</p>
-      </article>
-
-      <article class="publication">
-        <p class="year">2026 · CARE</p>
-        <h3>
-          Explainable Multi-Agent RAG Framework
-          for Agile Software Effort Estimation
-        </h3>
-        <p>Accepted.</p>
-      </article>
-
-    </div>
-
-    <p style="font-size:12px; margin-top:18px;">
-      Publication indexing and proceedings links will be
-      added when officially available.
-    </p>
-
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-
-<section class="content-section reveal" id="experience">
-  <div class="container">
-
-    <div class="section-header">
-      <p class="eyebrow">05 / Professional Background</p>
-      <h2>Experience</h2>
-    </div>
-
-    <article class="experience-card">
-
-      <h3>Senior Test Engineer</h3>
-
-      <p class="role">
-        Ideelit Software LLP | May 2024 – August 2025
-      </p>
-
-      <p>
-        Worked on manual and automated software testing,
-        including functional, regression and exploratory
-        testing. Used Playwright for test automation and
-        Jira within Agile development workflows.
-      </p>
-
-    </article>
-
-    <article class="experience-card">
-
-      <h3>Product Owner / Business Analyst Intern</h3>
-
-      <p class="role">
-        Priga Solutions | January 2023 – August 2023
-      </p>
-
-      <p>
-        Supported Agile project coordination, requirements
-        activities and team testing. Received a Best
-        Employee Award during the internship.
-      </p>
-
-    </article>
-
-    <article class="experience-card">
-
-      <h3>Teaching Intern</h3>
-
-      <p class="role">
-        Thiagarajar College of Engineering | August 2026 – Current
-      </p>
-
-      <p>
-        Academic teaching and educational content
-        development activities.
-      </p>
-
-    </article>
-
-  </div>
-</section>
-
-<!-- EDUCATION -->
-
-<section class="content-section reveal" id="education">
-  <div class="container">
-
-    <div class="section-header">
-      <p class="eyebrow">06 / Academic Background</p>
-      <h2>Education</h2>
-    </div>
-
-    <div class="education-list">
-
-      <article class="education-card">
-
-        <span class="education-icon">
-          <i data-lucide="graduation-cap"></i>
-        </span>
-
-        <div>
-          <h3>M.E. Computer Science and Engineering</h3>
-          <p>Thiagarajar College of Engineering, India</p>
-          <p>Expected completion: May 2027</p>
-          <p>CGPA: 9.35 / 10</p>
-        </div>
-
-      </article>
-
-      <article class="education-card">
-
-        <span class="education-icon">
-          <i data-lucide="book-open"></i>
-        </span>
-
-        <div>
-          <h3>B.Tech Information Technology</h3>
-          <p>Kamaraj College of Engineering and Technology, India</p>
-          <p>CGPA: 8.71 / 10</p>
-        </div>
-
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- LANGUAGES -->
-
-<section class="content-section reveal" id="languages">
-  <div class="container">
-
-    <div class="section-header">
-      <p class="eyebrow">07 / Communication</p>
-      <h2>Languages</h2>
-      <p>
-        Language proficiency and ongoing learning.
-      </p>
-    </div>
-
-    <div class="language-grid">
-
-      <article class="language-card">
-
-        <div class="language-icon">
-          <i data-lucide="languages"></i>
-        </div>
-
-        <h3>Tamil</h3>
-        <p>Native language</p>
-        <span class="language-level">NATIVE PROFICIENCY</span>
-
-      </article>
-
-      <article class="language-card">
-
-        <div class="language-icon">
-          <i data-lucide="message-circle"></i>
-        </div>
-
-        <h3>English</h3>
-        <p>Self-assessed B2 proficiency</p>
-        <span class="language-level">UPPER-INTERMEDIATE</span>
-
-      </article>
-
-      <article class="language-card">
-
-        <div class="language-icon">
-          <i data-lucide="book-open"></i>
-        </div>
-
-        <h3>German</h3>
-        <p>Currently learning</p>
-        <span class="language-level">BEGINNER</span>
-
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- CV -->
-
-<section class="content-section reveal" id="cv">
-  <div class="container">
-
-    <div class="cv-panel">
-
-      <div>
-        <p class="eyebrow">08 / Curriculum Vitae</p>
-        <h3>Academic CV</h3>
-        <p>
-          Detailed academic background, research work,
-          technical skills and professional experience.
-        </p>
-      </div>
-
-      <a href="CV.pdf" target="_blank" rel="noopener"
-        class="button button-dark">
-        <i data-lucide="file-text"></i>
-        View Academic CV
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="content-section reveal" id="contact">
-  <div class="container">
-
-    <div class="contact-panel">
-
-      <p class="eyebrow">Academic Communication</p>
-
-      <h2>Contact</h2>
-
-      <p>
-        I welcome academic discussions, research
-        collaborations and enquiries regarding
-        doctoral research opportunities.
-      </p>
-
-      <div class="hero-links">
-
-        <a class="button button-light"
-          href="mailto:srireshmaveerachamy@gmail.com">
-          <i data-lucide="mail"></i>
-          Email
-        </a>
-
-        <a class="button button-outline"
-          href="https://github.com/srireshma02"
-          target="_blank" rel="noopener">
-          <i data-lucide="github"></i>
-          GitHub
-        </a>
-
-        <a class="button button-outline"
-          href="https://www.linkedin.com/"
-          target="_blank" rel="noopener">
-          <i data-lucide="linkedin"></i>
-          LinkedIn
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="container footer-inner">
-
-    <div class="footer-brand">Sri Reshma Veerachamy</div>
-
-    <p>
-      Academic Research Portfolio ·
-      <span id="year"></span>
-    </p>
-
-  </div>
-</footer>
-
-<!-- BACK TO TOP -->
-
-<button id="backToTop" aria-label="Back to top">
-  ↑
-</button>
-
-<script>
-
-// Icon rendering
-
-if (window.lucide) {
-  lucide.createIcons();
-}
-
-// Footer year
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-// Mobile menu
-
-const menuButton = document.querySelector(".menu-toggle");
-const nav = document.getElementById("main-nav");
-
-menuButton.addEventListener("click", () => {
-  const open = nav.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(open));
-});
-
-document.querySelectorAll("nav a").forEach(link => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
-  });
-});
-
-// Scroll reveal
-
-if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.08 });
-
-  document.querySelectorAll(".reveal").forEach(section => {
-    observer.observe(section);
-  });
-} else {
-  document.querySelectorAll(".reveal").forEach(section => {
-    section.classList.add("visible");
-  });
-}
-
-// Back to top
-
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", () => {
-  backToTop.classList.toggle("show", window.scrollY > 300);
-});
-
-backToTop.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
-});
-
-</script>
+  </footer>
 
 </body>
 </html>
