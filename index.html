@@ -163,11 +163,18 @@ nav a.active {
 .hero {
   background: var(--burgundy);
   color: var(--white);
-  padding: 100px 0 90px;
+  padding: 90px 0;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.55fr .8fr;
+  align-items: center;
+  gap: 65px;
 }
 
 .hero-inner {
-  max-width: 850px;
+  min-width: 0;
 }
 
 .hero .eyebrow {
@@ -176,7 +183,7 @@ nav a.active {
 }
 
 .hero h1 {
-  font-size: clamp(56px, 8vw, 86px);
+  font-size: clamp(56px, 7vw, 82px);
   font-weight: 600;
   color: var(--white);
   letter-spacing: -.8px;
@@ -240,6 +247,84 @@ nav a.active {
 .button-dark {
   background: var(--burgundy);
   color: white;
+}
+
+/* PROFILE PHOTOGRAPH */
+
+.hero-profile {
+  text-align: center;
+  justify-self: center;
+}
+
+.profile-photo-frame {
+  position: relative;
+  width: 285px;
+  height: 285px;
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid var(--pink);
+  box-shadow:
+    0 0 0 7px rgba(233,184,202,.13),
+    0 16px 45px rgba(0,0,0,.20);
+  background: rgba(255,255,255,.08);
+  transition: transform .35s ease;
+}
+
+.profile-photo-frame:hover {
+  transform: translateY(-5px);
+}
+
+.profile-photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 50%;
+  border: 3px solid rgba(255,255,255,.65);
+}
+
+.profile-caption {
+  margin-top: 25px;
+  color: var(--white);
+  font-family: var(--heading);
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.profile-role {
+  color: var(--pink);
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+/* RESEARCH QUOTATION */
+
+.research-quote {
+  margin-top: 27px;
+  padding: 13px 18px;
+  border-left: 3px solid var(--pink);
+  background: rgba(255,255,255,.055);
+  border-radius: 0 4px 4px 0;
+}
+
+.research-quote p {
+  color: var(--blush);
+  font-family: var(--heading);
+  font-size: 23px;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.research-quote span {
+  display: block;
+  margin-top: 7px;
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
 }
 
 /* CONTENT SECTIONS */
@@ -511,6 +596,54 @@ section.content-section {
   margin-top: 8px;
 }
 
+/* LANGUAGES */
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.language-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--rose);
+  border-radius: 5px;
+  padding: 23px;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.language-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(100,31,56,.07);
+}
+
+.language-card .language-icon {
+  color: var(--rose);
+  margin-bottom: 12px;
+}
+
+.language-card h3 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.language-card p {
+  font-size: 13px;
+}
+
+.language-level {
+  display: inline-block;
+  margin-top: 13px;
+  padding: 5px 10px;
+  background: var(--blush);
+  color: var(--burgundy);
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
 /* CV */
 
 .cv-panel {
@@ -596,7 +729,55 @@ footer p {
   transform: translateY(0);
 }
 
+/* BACK TO TOP */
+
+#backToTop {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: var(--burgundy);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all .3s ease;
+  z-index: 999;
+}
+
+#backToTop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#backToTop:hover {
+  background: var(--rose);
+  transform: translateY(-3px);
+}
+
 /* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  nav a {
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .hero-layout {
+    gap: 35px;
+  }
+
+  .profile-photo-frame {
+    width: 245px;
+    height: 245px;
+  }
+}
 
 @media (max-width: 900px) {
   .menu-toggle {
@@ -621,6 +802,33 @@ footer p {
 
   nav a {
     padding: 11px;
+    font-size: 12px;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-profile {
+    grid-row: 1;
+  }
+
+  .hero-inner {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-links {
+    justify-content: center;
+  }
+
+  .research-quote {
+    text-align: left;
   }
 
   .about-layout {
@@ -638,15 +846,21 @@ footer p {
   }
 
   .hero {
-    padding: 72px 0;
+    padding: 65px 0;
   }
 
   .hero h1 {
     font-size: 58px;
   }
 
+  .profile-photo-frame {
+    width: 215px;
+    height: 215px;
+  }
+
   .project-grid,
-  .research-grid {
+  .research-grid,
+  .language-grid {
     grid-template-columns: 1fr;
   }
 
@@ -662,6 +876,11 @@ footer p {
 
   .education-card {
     padding: 17px;
+  }
+
+  #backToTop {
+    right: 18px;
+    bottom: 18px;
   }
 }
 
@@ -703,6 +922,7 @@ footer p {
       <a href="#publications"><i data-lucide="book-open"></i> Publications</a>
       <a href="#experience"><i data-lucide="briefcase-business"></i> Experience</a>
       <a href="#education"><i data-lucide="graduation-cap"></i> Education</a>
+      <a href="#languages"><i data-lucide="languages"></i> Languages</a>
       <a href="#contact"><i data-lucide="mail"></i> Contact</a>
 
     </nav>
@@ -715,39 +935,65 @@ footer p {
 
 <section class="hero" id="home">
   <div class="container">
-    <div class="hero-inner">
 
-      <p class="eyebrow">
-        Academic & Research Portfolio
-      </p>
+    <div class="hero-layout">
 
-      <h1>Sri Reshma <span>V.</span></h1>
+      <div class="hero-inner">
 
-      <p class="hero-subtitle">
-        M.E. Computer Science and Engineering
-      </p>
+        <p class="eyebrow">
+          Academic & Research Portfolio
+        </p>
 
-      <p class="hero-description">
-        Aspiring PhD researcher with interests in Artificial
-        Intelligence, Natural Language Processing, Large
-        Language Models and Explainable AI. My academic
-        work explores intelligent systems and their
-        applications across software engineering,
-        language technologies and healthcare.
-      </p>
+        <h1>Sri Reshma <span>V.</span></h1>
 
-      <div class="hero-links">
+        <p class="hero-subtitle">
+          M.E. Computer Science and Engineering
+        </p>
 
-        <a href="#projects" class="button button-light">
-          <i data-lucide="folder-open"></i>
-          View Research
-        </a>
+        <p class="hero-description">
+          Aspiring PhD researcher with interests in Artificial
+          Intelligence, Natural Language Processing, Large
+          Language Models and Explainable AI. My academic
+          work explores intelligent systems and their
+          applications across software engineering,
+          language technologies and healthcare.
+        </p>
 
-        <a href="CV.pdf" target="_blank"
-          rel="noopener" class="button button-outline">
-          <i data-lucide="file-text"></i>
-          Academic CV
-        </a>
+        <div class="research-quote">
+          <p>
+            “Stay curious. Question deeply, explore boldly,
+            and never stop learning.”
+          </p>
+          <span>A personal research philosophy</span>
+        </div>
+
+        <div class="hero-links">
+
+          <a href="#projects" class="button button-light">
+            <i data-lucide="folder-open"></i>
+            View Research
+          </a>
+
+          <a href="CV.pdf" target="_blank"
+            rel="noopener" class="button button-outline">
+            <i data-lucide="file-text"></i>
+            Academic CV
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-profile">
+
+        <div class="profile-photo-frame">
+          <img
+            src="assets/profile.jpg"
+            alt="Professional profile photograph of Sri Reshma Veerachamy">
+        </div>
+
+        <p class="profile-caption">Sri Reshma V</p>
+        <p class="profile-role">Aspiring PhD Researcher</p>
 
       </div>
 
@@ -1142,7 +1388,7 @@ footer p {
       <h3>Teaching Intern</h3>
 
       <p class="role">
-        Thiagarajar College of Engineering | August 2026 - Current
+        Thiagarajar College of Engineering | August 2026 – Current
       </p>
 
       <p>
@@ -1200,6 +1446,61 @@ footer p {
   </div>
 </section>
 
+<!-- LANGUAGES -->
+
+<section class="content-section reveal" id="languages">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">07 / Communication</p>
+      <h2>Languages</h2>
+      <p>
+        Language proficiency and ongoing learning.
+      </p>
+    </div>
+
+    <div class="language-grid">
+
+      <article class="language-card">
+
+        <div class="language-icon">
+          <i data-lucide="languages"></i>
+        </div>
+
+        <h3>Tamil</h3>
+        <p>Native language</p>
+        <span class="language-level">NATIVE PROFICIENCY</span>
+
+      </article>
+
+      <article class="language-card">
+
+        <div class="language-icon">
+          <i data-lucide="message-circle"></i>
+        </div>
+
+        <h3>English</h3>
+        <p>Self-assessed B2 proficiency</p>
+        <span class="language-level">UPPER-INTERMEDIATE</span>
+
+      </article>
+
+      <article class="language-card">
+
+        <div class="language-icon">
+          <i data-lucide="book-open"></i>
+        </div>
+
+        <h3>German</h3>
+        <p>Currently learning</p>
+        <span class="language-level">BEGINNER</span>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
 <!-- CV -->
 
 <section class="content-section reveal" id="cv">
@@ -1208,7 +1509,7 @@ footer p {
     <div class="cv-panel">
 
       <div>
-        <p class="eyebrow">07 / Curriculum Vitae</p>
+        <p class="eyebrow">08 / Curriculum Vitae</p>
         <h3>Academic CV</h3>
         <p>
           Detailed academic background, research work,
@@ -1287,6 +1588,12 @@ footer p {
   </div>
 </footer>
 
+<!-- BACK TO TOP -->
+
+<button id="backToTop" aria-label="Back to top">
+  ↑
+</button>
+
 <script>
 
 // Icon rendering
@@ -1338,57 +1645,22 @@ if ("IntersectionObserver" in window) {
   });
 }
 
-</script>
-<!-- Back to Top Button -->
-<button id="backToTop" aria-label="Back to top">
-  ↑
-</button>
+// Back to top
 
-<style>
-  #backToTop {
-    position: fixed;
-    bottom: 28px;
-    right: 28px;
-    width: 44px;
-    height: 44px;
-    border: none;
-    border-radius: 50%;
-    background: #641F38;
-    color: #fff;
-    font-size: 22px;
-    cursor: pointer;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(10px);
-    transition: all 0.3s ease;
-    z-index: 999;
-  }
+const backToTop = document.getElementById("backToTop");
 
-  #backToTop.show {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("show", window.scrollY > 300);
+});
 
-  #backToTop:hover {
-    background: #B86B87;
-    transform: translateY(-3px);
-  }
-</style>
-
-<script>
-  const backToTop = document.getElementById("backToTop");
-
-  window.addEventListener("scroll", () => {
-    backToTop.classList.toggle("show", window.scrollY > 300);
+backToTop.addEventListener("click", () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
   });
+});
 
-  backToTop.addEventListener("click", () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
-  });
 </script>
+
 </body>
 </html>
