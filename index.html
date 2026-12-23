@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Sri Reshma V. | Academic Research Portfolio</title>
+<title>Sri Reshma Veerachamy | Academic Research Portfolio</title>
 
-<meta name="description" content="Academic and research portfolio of Sri Reshma V., M.E. Computer Science and Engineering, with research interests in Artificial Intelligence, NLP, LLMs and Explainable AI.">
+<meta name="description" content="Academic and research portfolio of Sri Reshma Veerachamy, M.E. Computer Science and Engineering, with research interests in Artificial Intelligence, NLP, LLMs and Explainable AI.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -685,7 +685,7 @@ footer p {
 <header>
   <div class="container navbar">
 
-    <a href="#home" class="brand">SRV.</a>
+    <a href="#home" class="brand">Sri Reshma V</a>
 
     <button class="menu-toggle"
       aria-label="Toggle navigation"
@@ -1142,7 +1142,7 @@ footer p {
       <h3>Teaching Intern</h3>
 
       <p class="role">
-        Thiagarajar College of Engineering
+        Thiagarajar College of Engineering | August 2026 - Current
       </p>
 
       <p>
@@ -1277,7 +1277,7 @@ footer p {
 <footer>
   <div class="container footer-inner">
 
-    <div class="footer-brand">Sri Reshma V.</div>
+    <div class="footer-brand">Sri Reshma Veerachamy</div>
 
     <p>
       Academic Research Portfolio ·
@@ -1339,6 +1339,56 @@ if ("IntersectionObserver" in window) {
 }
 
 </script>
+<!-- Back to Top Button -->
+<button id="backToTop" aria-label="Back to top">
+  ↑
+</button>
 
+<style>
+  #backToTop {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: #641F38;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 999;
+  }
+
+  #backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  #backToTop:hover {
+    background: #B86B87;
+    transform: translateY(-3px);
+  }
+</style>
+
+<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("show", window.scrollY > 300);
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
 </body>
 </html>
