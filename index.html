@@ -2,108 +2,1851 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sri Reshma V | Research Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sri Reshma V. | Research Journal</title>
+
+<meta name="description"
+content="Academic research portfolio of Sri Reshma V., AI researcher and aspiring PhD applicant.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/lucide@0.468.0"></script>
+
+<style>
+
+/* =====================================
+   THEME — BURGUNDY & BLUSH PINK
+===================================== */
+
+:root {
+  --wine: #70263f;
+  --deep: #401326;
+  --dark: #30101f;
+  --rose: #b86b87;
+  --pink: #e9b8ca;
+  --blush: #f8e3eb;
+  --cream: #fff8fa;
+  --paper: #fffdfd;
+  --text: #39232e;
+  --muted: #775967;
+  --border: #eacbd7;
+
+  --heading: 'Cormorant Garamond', Georgia, serif;
+  --body: 'DM Sans', Arial, sans-serif;
+  --hand: 'Caveat', cursive;
+  --signature: 'Great Vibes', cursive;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 105px;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: var(--body);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(38px, 5vw, 58px);
+  color: var(--wine);
+}
+
+h3 {
+  font-size: 29px;
+  color: var(--wine);
+}
+
+p {
+  color: var(--muted);
+}
+
+svg.lucide {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.7;
+  flex-shrink: 0;
+}
+
+::selection {
+  background: var(--pink);
+  color: var(--deep);
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+.handwritten {
+  font-family: var(--hand);
+  font-size: 29px;
+  font-weight: 600;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 5%;
+  background: rgba(255,248,250,.96);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 20px rgba(64,19,38,.06);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.monogram {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  border-radius: 50%;
+  background: var(--wine);
+  color: var(--blush);
+  font-family: var(--heading);
+  font-size: 27px;
+  font-weight: 700;
+  border: 3px double var(--pink);
+  transition: transform .4s;
+}
+
+.brand:hover .monogram {
+  transform: rotate(-12deg) scale(1.08);
+}
+
+.brand-name {
+  font-family: var(--heading);
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--wine);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--wine);
+  padding: 9px 12px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .3s, transform .3s;
+}
+
+nav a svg {
+  width: 17px !important;
+  height: 17px !important;
+  transition: transform .3s;
+}
+
+nav a:hover,
+nav a.active {
+  background: var(--blush);
+}
+
+nav a:hover svg {
+  transform: translateY(-3px) rotate(-12deg);
+}
+
+nav a:last-child {
+  background: var(--wine);
+  color: white;
+}
+
+nav a:last-child:hover {
+  background: var(--rose);
+}
+
+.menu-toggle {
+  display: none;
+  border: 1px solid var(--border);
+  background: var(--blush);
+  color: var(--wine);
+  border-radius: 12px;
+  padding: 9px;
+  cursor: pointer;
+}
+
+/* =====================================
+   HERO — CELESTIAL RESEARCH UNIVERSE
+===================================== */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 570px;
+  padding: 75px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  background:
+    radial-gradient(circle at 78% 35%,
+      rgba(232,166,191,.32), transparent 32%),
+    linear-gradient(125deg,
+      var(--dark), var(--wine) 65%, #9d506e);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(#e9b8ca 1px, transparent 1px);
+  background-size: 29px 29px;
+  opacity: .18;
+  pointer-events: none;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  animation: fadeUp 1s ease both;
+}
+
+.hero .handwritten {
+  color: var(--pink);
+  margin-bottom: 10px;
+}
+
+.hero .eyebrow {
+  color: var(--pink);
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  color: white;
+  font-size: clamp(58px, 8vw, 105px);
+  font-weight: 600;
+  line-height: .98;
+  letter-spacing: -2px;
+}
+
+.hero h1 em {
+  color: var(--pink);
+}
+
+.hero-description {
+  margin-top: 23px;
+  color: var(--blush);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.hero-tags span {
+  border: 1px solid rgba(233,184,202,.5);
+  border-radius: 25px;
+  padding: 5px 13px;
+  font-size: 12px;
+  color: var(--blush);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 23px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(64,19,38,.22);
+}
+
+.btn.primary {
+  background: var(--pink);
+  color: var(--deep);
+}
+
+.btn.outline {
+  border: 1px solid var(--pink);
+  color: white;
+}
+
+.btn.wine {
+  background: var(--wine);
+  color: white;
+}
+
+/* =====================================
+   ILLUSTRATED HERO ART
+===================================== */
+
+.hero-art {
+  position: relative;
+  width: 340px;
+  height: 370px;
+  flex-shrink: 0;
+  animation: float 6s ease-in-out infinite;
+}
+
+.art-orbit {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(233,184,202,.5);
+  border-radius: 50%;
+}
+
+.art-orbit.inner {
+  inset: 30px;
+  border-style: dashed;
+  animation: rotate 40s linear infinite;
+}
+
+.journal-art {
+  position: absolute;
+  inset: 20px;
+  width: calc(100% - 40px);
+  height: calc(100% - 40px);
+  filter: drop-shadow(0 8px 12px rgba(48,16,31,.2));
+}
+
+.art-star,
+.art-moon,
+.art-bow,
+.art-butterfly {
+  position: absolute;
+  color: var(--pink);
+  z-index: 2;
+}
+
+.art-star {
+  top: 0;
+  right: 15px;
+  font-size: 40px;
+  animation: twinkle 3s infinite;
+}
+
+.art-moon {
+  left: 0;
+  bottom: 5px;
+  font-size: 55px;
+  animation: float 4s infinite;
+}
+
+.art-bow {
+  top: 15px;
+  left: 10px;
+  font-size: 29px;
+  animation: gentleTilt 4s infinite;
+}
+
+.art-butterfly {
+  bottom: 30px;
+  right: 0;
+  font-size: 30px;
+  animation: float 4s infinite;
+}
+
+/* =====================================
+   DECORATIVE RIBBON
+===================================== */
+
+.ribbon {
+  padding: 15px 20px;
+  background: var(--pink);
+  color: var(--wine);
+  text-align: center;
+  font-family: var(--heading);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 6%;
+}
+
+.content section {
+  padding: 52px 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.section-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: var(--wine);
+  color: white;
+  border-radius: 19px;
+  box-shadow: 5px 5px 0 var(--pink);
+  transition: transform .3s;
+}
+
+.section-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.section-heading:hover .section-icon {
+  transform: rotate(-9deg);
+}
+
+/* =====================================
+   ABOUT ME
+===================================== */
+
+.about-card {
+  position: relative;
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(112,38,63,.06);
+}
+
+.about-symbol {
+  font-size: 60px;
+  color: var(--rose);
+  line-height: 1;
+  animation: gentleTilt 5s infinite;
+}
+
+.about-card p + p {
+  margin-top: 14px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.tags span,
+.category {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 25px;
+  background: var(--blush);
+  color: var(--wine);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =====================================
+   RESEARCH INTERESTS
+===================================== */
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.interest {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 22px;
+  border-radius: 19px;
+  border: 1px solid var(--border);
+  background: var(--blush);
+  color: var(--wine);
+  font-weight: 600;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.interest:nth-child(even) {
+  background: #f0d3df;
+}
+
+.interest svg {
+  width: 29px !important;
+  height: 29px !important;
+}
+
+.interest:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(112,38,63,.12);
+}
+
+.interest:hover svg {
+  animation: gentleTilt .6s;
+}
+
+/* =====================================
+   PROJECT CARDS
+===================================== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.project-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--paper);
+  overflow: hidden;
+  transition: transform .35s, box-shadow .35s;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--wine), var(--pink));
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(112,38,63,.14);
+}
+
+.project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.project-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 19px;
+  background: var(--blush);
+  color: var(--wine);
+  transition: transform .3s;
+}
+
+.project-icon svg {
+  width: 31px !important;
+  height: 31px !important;
+}
+
+.project-card:hover .project-icon {
+  transform: rotate(-10deg) scale(1.1);
+}
+
+.number {
+  font-family: var(--heading);
+  font-size: 38px;
+  color: var(--pink);
+  font-weight: 700;
+}
+
+.project-card h3 {
+  margin: 14px 0 10px;
+}
+
+.project-card > p:not(.category) {
+  margin-bottom: 16px;
+}
+
+.project-card details {
+  width: 100%;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
+.project-card summary {
+  cursor: pointer;
+  color: var(--wine);
+  font-weight: 700;
+}
+
+.project-card details p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* =====================================
+   PUBLICATIONS
+===================================== */
+
+.timeline {
+  margin-left: 8px;
+  border-left: 3px solid var(--pink);
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -37px;
+  top: 6px;
+  width: 15px;
+  height: 15px;
+  border: 3px solid var(--cream);
+  border-radius: 50%;
+  background: var(--rose);
+}
+
+.year {
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.timeline-item h3 {
+  margin: 5px 0;
+}
+
+/* =====================================
+   EDUCATION & CV
+===================================== */
+
+.education-card,
+.cv-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--blush);
+}
+
+.education-card > svg {
+  width: 42px !important;
+  height: 42px !important;
+  color: var(--wine);
+}
+
+.cv-card {
+  justify-content: space-between;
+  background: var(--paper);
+}
+
+/* =====================================
+   CONTACT
+===================================== */
+
+.contact-card {
+  position: relative;
+  overflow: hidden;
+  padding: 55px 25px;
+  border-radius: 28px;
+  text-align: center;
+  background: linear-gradient(125deg,
+    var(--dark), var(--wine), #a65875);
+}
+
+.contact-card h2 {
+  color: white;
+}
+
+.contact-card p {
+  color: var(--blush);
+  max-width: 620px;
+  margin: 10px auto;
+}
+
+.contact-card .handwritten {
+  color: var(--pink);
+}
+
+.contact-card .actions {
+  justify-content: center;
+}
+
+.contact-sparkle {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: var(--pink);
+  font-size: 38px;
+  animation: twinkle 3s infinite;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  background: var(--dark);
+}
+
+footer p {
+  color: var(--pink);
+}
+
+.footer-ornament {
+  font-size: 25px;
+  letter-spacing: 8px;
+  color: var(--pink);
+}
+
+.signature {
+  font-family: var(--signature);
+  font-size: 52px;
+  color: var(--blush);
+  margin: 8px 0;
+}
+
+footer .handwritten {
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.footer-small {
+  font-size: 12px;
+  opacity: .8;
+}
+
+/* =====================================
+   FLOATING DECORATIONS
+===================================== */
+
+.floating-decor {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.floating-decor span {
+  position: absolute;
+  color: var(--rose);
+  opacity: .45;
+}
+
+.float-flower {
+  left: 1.5%;
+  bottom: 18%;
+  font-size: 28px;
+  animation: float 6s infinite;
+}
+
+.float-star {
+  right: 1.5%;
+  top: 40%;
+  font-size: 28px;
+  animation: twinkle 3s infinite;
+}
+
+.float-butterfly {
+  right: 2%;
+  bottom: 15%;
+  font-size: 24px;
+  animation: float 5s infinite;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: .55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes gentleTilt {
+  0%, 100% { transform: rotate(0); }
+  50% { transform: rotate(-10deg); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal.visible {
+  animation: fadeUp .7s ease both;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1150px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-art {
+    width: 260px;
+    height: 290px;
+  }
+
+  .interest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    padding: 8px 0;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    padding: 50px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .hero-art {
+    align-self: center;
+    width: 240px;
+    height: 260px;
+  }
+
+  .floating-decor {
+    display: none;
+  }
+
+  html {
+    scroll-padding-top: 85px;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: clamp(54px, 13vw, 75px);
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .content section {
+    padding: 32px 0;
+  }
+
+  .about-card,
+  .education-card,
+  .cv-card {
+    padding: 22px;
+  }
+
+  .about-card,
+  .cv-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .interest {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .section-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .ribbon {
+    font-size: 17px;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+</style>
 </head>
 
 <body>
 
-<header>
-    <nav>
-        <h2>Sri Reshma V</h2>
-        <div>
-            <a href="#about">About</a>
-            <a href="#research">Research</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+<!-- ===================================
+     NAVIGATION
+=================================== -->
+
+<header class="navbar">
+
+  <a class="brand" href="#home">
+    <span class="monogram">SR</span>
+    <span class="brand-name">Research Journal</span>
+  </a>
+
+  <button class="menu-toggle"
+    aria-label="Toggle navigation"
+    aria-expanded="false"
+    aria-controls="main-nav">
+    <i data-lucide="menu"></i>
+  </button>
+
+  <nav id="main-nav" aria-label="Main navigation">
+
+    <a href="#home">
+      <i data-lucide="house"></i> Home
+    </a>
+
+    <a href="#about">
+      <i data-lucide="user-round"></i> About
+    </a>
+
+    <a href="#research">
+      <i data-lucide="brain"></i> Research
+    </a>
+
+    <a href="#projects">
+      <i data-lucide="folder-open"></i> Projects
+    </a>
+
+    <a href="#publications">
+      <i data-lucide="book-open"></i> Publications
+    </a>
+
+    <a href="#education">
+      <i data-lucide="graduation-cap"></i> Education
+    </a>
+
+    <a href="#contact">
+      <i data-lucide="mail"></i> Contact
+    </a>
+
+  </nav>
 </header>
 
-<section class="hero">
-    <p class="eyebrow">ACADEMIC & RESEARCH PORTFOLIO</p>
-    <h1>Exploring AI for<br>Meaningful Impact.</h1>
-    <p>
-        M.E. Computer Science and Engineering
-        | AI Research Enthusiast
+<main>
+
+<!-- ===================================
+     HERO SECTION
+=================================== -->
+
+<section class="hero" id="home">
+
+  <div class="hero-copy">
+
+    <p class="handwritten">
+      Welcome to my little research universe ♡
     </p>
-    <a class="button" href="#projects">Explore My Research</a>
-</section>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am a postgraduate student pursuing an M.E. in Computer
-        Science and Engineering at Thiagarajar College of Engineering,
-        India. My academic interests focus on Artificial Intelligence,
-        Natural Language Processing, Large Language Models, and
-        Explainable AI.
+    <p class="eyebrow">
+      Academic Research Portfolio
     </p>
-    <p>
-        I am interested in developing intelligent, trustworthy,
-        and human-centred AI systems through research.
+
+    <h1>
+      Hello, I'm<br>
+      <em>Sri Reshma V.</em>
+    </h1>
+
+    <p class="hero-description">
+      M.E. Computer Science and Engineering<br>
+      AI Research Enthusiast · Aspiring PhD Researcher
     </p>
+
+    <div class="hero-tags">
+      <span>✧ NLP</span>
+      <span>✧ Explainable AI</span>
+      <span>✧ LLMs</span>
+      <span>✧ Multi-Agent AI</span>
+    </div>
+
+    <div class="actions">
+
+      <a class="btn primary" href="#projects">
+        <i data-lucide="folder-open"></i>
+        Explore Research
+      </a>
+
+      <a class="btn outline"
+        href="CV.pdf"
+        target="_blank" rel="noopener">
+        <i data-lucide="file-down"></i>
+        Academic CV
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- Custom illustrated academic journal -->
+
+  <div class="hero-art" aria-hidden="true">
+
+    <div class="art-orbit"></div>
+    <div class="art-orbit inner"></div>
+
+    <svg class="journal-art"
+      viewBox="0 0 320 340"
+      xmlns="http://www.w3.org/2000/svg">
+
+      <!-- Book -->
+
+      <g transform="rotate(-10 160 180)">
+
+        <rect x="66" y="98"
+          width="185" height="215"
+          rx="14" fill="#401326"/>
+
+        <rect x="59" y="88"
+          width="185" height="215"
+          rx="14" fill="#e9b8ca"
+          stroke="#f8e3eb" stroke-width="3"/>
+
+        <rect x="73" y="99"
+          width="158" height="190"
+          rx="9" fill="#70263f"
+          stroke="#b86b87" stroke-width="2"/>
+
+        <rect x="84" y="111"
+          width="136" height="165"
+          rx="5" fill="none"
+          stroke="#e9b8ca" stroke-width="1.5"/>
+
+        <!-- Moon on book -->
+
+        <path d="M173 143
+          A39 39 0 1 0 199 199
+          A36 36 0 0 1 173 143Z"
+          fill="#e9b8ca"/>
+
+        <path d="M119 225 H185"
+          stroke="#e9b8ca" stroke-width="2"/>
+
+        <path d="M132 237 H173"
+          stroke="#e9b8ca" stroke-width="2"/>
+
+        <!-- Stars -->
+
+        <g fill="#f8e3eb">
+          <path d="M119 143 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z"/>
+          <path d="M190 119 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3Z"/>
+          <circle cx="105" cy="195" r="3"/>
+          <circle cx="201" cy="215" r="3"/>
+        </g>
+
+      </g>
+
+      <!-- Pink ribbon bow -->
+
+      <g transform="translate(65 87)">
+        <path d="M0 0 Q-43 -35 -45 -3
+          Q-38 20 0 0Z"
+          fill="#e9b8ca" stroke="#b86b87" stroke-width="2"/>
+
+        <path d="M0 0 Q43 -35 45 -3
+          Q38 20 0 0Z"
+          fill="#e9b8ca" stroke="#b86b87" stroke-width="2"/>
+
+        <path d="M-4 5 L-22 44 L-7 36 L0 47 L7 7"
+          fill="#f8e3eb"/>
+
+        <path d="M4 5 L27 40 L14 37 L10 48 L-6 8"
+          fill="#e9b8ca"/>
+
+        <circle r="10" fill="#b86b87"/>
+      </g>
+
+      <!-- Botanical flowers -->
+
+      <g transform="translate(249 247)">
+
+        <g stroke="#e9b8ca" stroke-width="3" fill="none">
+          <path d="M0 45 Q-10 15 0 -12"/>
+          <path d="M0 45 Q20 5 30 -32"/>
+        </g>
+
+        <g fill="#b86b87">
+          <path d="M0 29 Q-38 23 -34 -2 Q-6 2 0 29Z"/>
+          <path d="M8 17 Q37 -6 43 4 Q36 26 8 17Z"/>
+        </g>
+
+        <g fill="#e9b8ca" stroke="#b86b87" stroke-width="1">
+          <ellipse cx="0" cy="-28" rx="11" ry="19"/>
+          <ellipse cx="0" cy="-28" rx="11" ry="19" transform="rotate(60 0 -12)"/>
+          <ellipse cx="0" cy="-28" rx="11" ry="19" transform="rotate(120 0 -12)"/>
+          <ellipse cx="0" cy="-28" rx="11" ry="19" transform="rotate(180 0 -12)"/>
+          <ellipse cx="0" cy="-28" rx="11" ry="19" transform="rotate(240 0 -12)"/>
+          <ellipse cx="0" cy="-28" rx="11" ry="19" transform="rotate(300 0 -12)"/>
+        </g>
+
+        <circle cy="-12" r="8" fill="#b86b87"/>
+
+        <g fill="#f8e3eb">
+          <circle cx="30" cy="-34" r="12"/>
+          <circle cx="22" cy="-43" r="9"/>
+          <circle cx="38" cy="-43" r="9"/>
+          <circle cx="30" cy="-50" r="9"/>
+        </g>
+
+      </g>
+
+    </svg>
+
+    <span class="art-star">✧</span>
+    <span class="art-moon">☾</span>
+    <span class="art-bow">🎀</span>
+    <span class="art-butterfly">🦋</span>
+
+  </div>
+
 </section>
 
-<section id="research">
-    <h2>Research Interests</h2>
-    <div class="grid">
-        <div class="item">Artificial Intelligence</div>
-        <div class="item">Natural Language Processing</div>
-        <div class="item">Large Language Models</div>
-        <div class="item">Explainable AI</div>
-        <div class="item">Multi-Agent AI</div>
-        <div class="item">AI for Healthcare</div>
+<div class="ribbon">
+  ✦ Artificial Intelligence · Language Models · Explainable AI ✦
+</div>
+
+<!-- ===================================
+     MAIN CONTENT
+=================================== -->
+
+<div class="content">
+
+<!-- ABOUT -->
+
+<section id="about" class="reveal">
+
+  <div class="section-heading">
+
+    <span class="section-icon">
+      <i data-lucide="user-round"></i>
+    </span>
+
+    <div>
+      <p class="eyebrow">01 / My Profile</p>
+      <h2>About Me</h2>
     </div>
+
+  </div>
+
+  <div class="about-card">
+
+    <span class="about-symbol">✿</span>
+
+    <div>
+
+      <p>
+        I am pursuing an M.E. in Computer Science and
+        Engineering at Thiagarajar College of Engineering,
+        India, with an expected completion date of May 2027.
+      </p>
+
+      <p>
+        My research interests lie at the intersection of
+        Artificial Intelligence, Natural Language Processing,
+        Large Language Models, Explainable AI and
+        human-centred intelligent systems.
+      </p>
+
+      <p>
+        With experience in software testing and collaborative
+        academic research, I aspire to pursue doctoral research
+        in trustworthy, interpretable and socially meaningful AI.
+      </p>
+
+      <div class="tags">
+        <span>Postgraduate Student</span>
+        <span>Aspiring PhD Researcher</span>
+        <span>AI Research Enthusiast</span>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
-<section id="projects">
-    <h2>Selected Research Projects</h2>
-    <div class="project">
-        <h3>Explainable Multi-Agent RAG Framework</h3>
-        <p>AI-driven software effort estimation using retrieval-augmented generation and explainable multi-agent systems.</p>
-        <a href="projects/multi-agent-rag.md">View Project →</a>
+<!-- RESEARCH INTERESTS -->
+
+<section id="research" class="reveal">
+
+  <div class="section-heading">
+
+    <span class="section-icon">
+      <i data-lucide="brain"></i>
+    </span>
+
+    <div>
+      <p class="eyebrow">02 / Research Focus</p>
+      <h2>Research Interests</h2>
     </div>
 
-    <div class="project">
-        <h3>Reddit Pharmacovigilance Using NLP</h3>
-        <p>Mining potential adverse drug event signals from patient communities using natural language processing.</p>
-        <a href="projects/pharmacovigilance.md">View Project →</a>
+  </div>
+
+  <div class="interest-grid">
+
+    <div class="interest">
+      <i data-lucide="brain"></i>
+      Artificial Intelligence
     </div>
 
-    <div class="project">
-        <h3>Live Sign Language Recognition</h3>
-        <p>Sign language recognition using CNN, BiLSTM, and NLP techniques.</p>
-        <a href="projects/sign-language.md">View Project →</a>
+    <div class="interest">
+      <i data-lucide="languages"></i>
+      Natural Language Processing
     </div>
 
-    <div class="project">
-        <h3>AI-Powered Conversational Chatbots for Mental Wellbeing</h3>
-        <p>A literature survey exploring AI-based conversational systems for mental wellbeing.</p>
-        <a href="projects/mental-wellbeing.md">View Project →</a>
+    <div class="interest">
+      <i data-lucide="bot"></i>
+      Large Language Models
     </div>
+
+    <div class="interest">
+      <i data-lucide="lightbulb"></i>
+      Explainable AI
+    </div>
+
+    <div class="interest">
+      <i data-lucide="network"></i>
+      Multi-Agent AI
+    </div>
+
+    <div class="interest">
+      <i data-lucide="heart-pulse"></i>
+      AI for Healthcare
+    </div>
+
+    <div class="interest">
+      <i data-lucide="database"></i>
+      Retrieval-Augmented Generation
+    </div>
+
+    <div class="interest">
+      <i data-lucide="users"></i>
+      Human-Centred AI
+    </div>
+
+    <div class="interest">
+      <i data-lucide="code-xml"></i>
+      AI in Software Engineering
+    </div>
+
+  </div>
+
 </section>
-<section id="cv">
-    <h2>Academic CV</h2>
-    <p>Explore my academic background, research experience,
-    publications, and technical skills.</p>
-    <a class="button" href="CV.pdf" target="_blank">
-        Download Academic CV
+
+<!-- PROJECTS -->
+
+<section id="projects" class="reveal">
+
+  <div class="section-heading">
+
+    <span class="section-icon">
+      <i data-lucide="folder-open"></i>
+    </span>
+
+    <div>
+      <p class="eyebrow">03 / Research Portfolio</p>
+      <h2>Selected Projects</h2>
+    </div>
+
+  </div>
+
+  <div class="project-grid">
+
+    <!-- PROJECT 01 -->
+
+    <article class="project-card">
+
+      <div class="project-top">
+        <span class="project-icon">
+          <i data-lucide="network"></i>
+        </span>
+        <span class="number">01</span>
+      </div>
+
+      <p class="category">LLM · RAG · XAI</p>
+
+      <h3>
+        Explainable Multi-Agent RAG Framework
+        for Agile Software Effort Estimation
+      </h3>
+
+      <p>
+        A retrieval-augmented multi-agent framework
+        exploring explainable software effort estimation
+        using historical project information.
+      </p>
+
+      <div class="tags">
+        <span>Python</span>
+        <span>Llama 3.2</span>
+        <span>RAG</span>
+      </div>
+
+      <details>
+        <summary>Explore project</summary>
+        <p>
+          The framework combines historical project retrieval
+          with language-model-based reasoning. A TF-IDF
+          and Ridge regression baseline supports evaluation
+          using effort estimation metrics.
+        </p>
+        <p>Conference: CARE 2026 — Accepted.</p>
+      </details>
+
+    </article>
+
+    <!-- PROJECT 02 -->
+
+    <article class="project-card">
+
+      <div class="project-top">
+        <span class="project-icon">
+          <i data-lucide="heart-pulse"></i>
+        </span>
+        <span class="number">02</span>
+      </div>
+
+      <p class="category">NLP · Healthcare</p>
+
+      <h3>
+        Reddit Pharmacovigilance:
+        Mining Drug Side-Effect Signals
+      </h3>
+
+      <p>
+        Exploring NLP techniques to identify potential
+        adverse drug event signals from patient
+        discussions in online communities.
+      </p>
+
+      <div class="tags">
+        <span>NLP</span>
+        <span>SciBERT</span>
+        <span>LLaMA</span>
+      </div>
+
+      <details>
+        <summary>Explore project</summary>
+        <p>
+          The study investigates patient-generated text,
+          language model processing and comparison with
+          FAERS reports to explore potential safety signals.
+        </p>
+        <p>Conference: ICE2CPT 2026 — Accepted and presented.</p>
+      </details>
+
+    </article>
+
+    <!-- PROJECT 03 -->
+
+    <article class="project-card">
+
+      <div class="project-top">
+        <span class="project-icon">
+          <i data-lucide="hand"></i>
+        </span>
+        <span class="number">03</span>
+      </div>
+
+      <p class="category">Deep Learning · Vision</p>
+
+      <h3>
+        Live Sign Language Recognition
+        Using CNN, BiLSTM and NLP
+      </h3>
+
+      <p>
+        A computer vision and language processing
+        framework for Indian Sign Language recognition.
+      </p>
+
+      <div class="tags">
+        <span>CNN</span>
+        <span>BiLSTM</span>
+        <span>MediaPipe</span>
+      </div>
+
+      <details>
+        <summary>Explore project</summary>
+        <p>
+          The system combines visual feature extraction,
+          temporal modelling and language processing.
+          It achieved 93.6% accuracy on a balanced
+          35-word subset.
+        </p>
+        <p>Conference: ICONCEPT 2026 — Accepted and presented.</p>
+      </details>
+
+    </article>
+
+    <!-- PROJECT 04 -->
+
+    <article class="project-card">
+
+      <div class="project-top">
+        <span class="project-icon">
+          <i data-lucide="messages-square"></i>
+        </span>
+        <span class="number">04</span>
+      </div>
+
+      <p class="category">Conversational AI</p>
+
+      <h3>
+        AI-Powered Conversational Chatbots
+        for Mental Wellbeing
+      </h3>
+
+      <p>
+        A comprehensive literature survey examining
+        conversational AI, emotional wellbeing,
+        privacy and responsible design.
+      </p>
+
+      <div class="tags">
+        <span>Chatbots</span>
+        <span>LLMs</span>
+        <span>Healthcare AI</span>
+      </div>
+
+      <details>
+        <summary>Explore project</summary>
+        <p>
+          The survey examines over 50 research papers,
+          covering emotion recognition, multimodal
+          interaction, ethical considerations and
+          clinical validation.
+        </p>
+        <p>Manuscript status: Submitted.</p>
+      </details>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- PUBLICATIONS -->
+
+<section id="publications" class="reveal">
+
+  <div class="section-heading">
+
+    <span class="section-icon">
+      <i data-lucide="book-open"></i>
+    </span>
+
+    <div>
+      <p class="eyebrow">04 / Academic Outputs</p>
+      <h2>Publications & Conferences</h2>
+    </div>
+
+  </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <p class="year">2026 · ICE2CPT</p>
+      <h3>Reddit Pharmacovigilance</h3>
+      <p>Accepted and presented</p>
+    </div>
+
+    <div class="timeline-item">
+      <p class="year">2026 · ICONCEPT</p>
+      <h3>Live Sign Language Recognition</h3>
+      <p>Accepted and presented</p>
+    </div>
+
+    <div class="timeline-item">
+      <p class="year">2026 · CARE</p>
+      <h3>Explainable Multi-Agent RAG Framework</h3>
+      <p>Accepted</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education" class="reveal">
+
+  <div class="section-heading">
+
+    <span class="section-icon">
+      <i data-lucide="graduation-cap"></i>
+    </span>
+
+    <div>
+      <p class="eyebrow">05 / Academic Journey</p>
+      <h2>Education</h2>
+    </div>
+
+  </div>
+
+  <div class="education-card">
+
+    <i data-lucide="graduation-cap"></i>
+
+    <div>
+
+      <h3>M.E. Computer Science and Engineering</h3>
+
+      <p>Thiagarajar College of Engineering, India</p>
+      <p>Expected completion: May 2027</p>
+
+      <div class="tags">
+        <span>CGPA: 9.35 / 10</span>
+        <span>English-taught</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <br>
+
+  <div class="education-card">
+
+    <i data-lucide="book-open"></i>
+
+    <div>
+
+      <h3>B.Tech Information Technology</h3>
+
+      <p>Undergraduate Degree</p>
+
+      <div class="tags">
+        <span>CGPA: 8.71 / 10</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CV -->
+
+<section id="cv" class="reveal">
+
+  <div class="cv-card">
+
+    <div>
+
+      <p class="eyebrow">06 / Curriculum Vitae</p>
+      <h2>Academic CV</h2>
+
+      <p>
+        Explore my academic background, research,
+        technical skills and professional experience.
+      </p>
+
+    </div>
+
+    <a class="btn wine"
+      href="CV.pdf"
+      target="_blank" rel="noopener">
+
+      <i data-lucide="file-down"></i>
+      View CV
+
     </a>
+
+  </div>
+
 </section>
-<section id="contact">
-    <h2>Connect With Me</h2>
-    <p>Email: srireshmaveerachamy@gmail.com</p>
-    <p>GitHub: <a href="https://github.com/srireshma02">srireshma02</a></p>
-    <p>LinkedIn: <a href="www.linkedin.com/in/srireshma02">My LinkedIn Profile</a></p>
+
+<!-- CONTACT -->
+
+<section id="contact" class="reveal">
+
+  <div class="contact-card">
+
+    <span class="contact-sparkle">✧</span>
+
+    <p class="handwritten">
+      Let's connect ♡
+    </p>
+
+    <h2>Get in Touch</h2>
+
+    <p>
+      Open to PhD opportunities, academic collaborations
+      and meaningful research discussions.
+    </p>
+
+    <div class="actions">
+
+      <a class="btn primary"
+        href="mailto:srireshmaveerachamy@gmail.com">
+
+        <i data-lucide="mail"></i>
+        Email Me
+
+      </a>
+
+      <a class="btn outline"
+        href="https://github.com/srireshma02"
+        target="_blank" rel="noopener">
+
+        <i data-lucide="github"></i>
+        GitHub
+
+      </a>
+
+    </div>
+
+  </div>
+
 </section>
+
+</div>
+
+</main>
+
+<!-- ===================================
+     FLOATING ORNAMENTS
+=================================== -->
+
+<div class="floating-decor" aria-hidden="true">
+  <span class="float-flower">✿</span>
+  <span class="float-star">✧</span>
+  <span class="float-butterfly">🦋</span>
+</div>
+
+<!-- ===================================
+     FOOTER
+=================================== -->
 
 <footer>
-    <p>© 2026 Sri Reshma V | Academic Research Portfolio</p>
+
+  <div class="footer-ornament">
+    ✧ ✿ ☾ ✿ ✧
+  </div>
+
+  <p class="signature">Sri Reshma V.</p>
+
+  <p>
+    Research · Curiosity · Creativity
+  </p>
+
+  <p class="handwritten">
+    Thank you for visiting my research journal ♡
+  </p>
+
+  <p class="footer-small">
+    © <span id="year"></span> Sri Reshma V.
+  </p>
+
 </footer>
+
+<!-- ===================================
+     JAVASCRIPT
+=================================== -->
+
+<script>
+
+// Load navigation and section icons
+
+if (window.lucide) {
+  lucide.createIcons();
+}
+
+// Current year
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// Mobile navigation
+
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.getElementById("main-nav");
+
+menuButton.addEventListener("click", () => {
+
+  const isOpen = nav.classList.toggle("open");
+
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+
+});
+
+document.querySelectorAll("nav a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    nav.classList.remove("open");
+
+    menuButton.setAttribute("aria-expanded", "false");
+
+    document.querySelectorAll("nav a").forEach(a => {
+      a.classList.remove("active");
+    });
+
+    link.classList.add("active");
+
+  });
+
+});
+
+// Gentle scroll animations
+
+if ("IntersectionObserver" in window) {
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll(".reveal").forEach(section => {
+    observer.observe(section);
+  });
+
+}
+
+</script>
 
 </body>
 </html>
-
