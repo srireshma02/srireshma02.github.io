@@ -5,60 +5,49 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Sri Reshma V. | Research Journal</title>
+<title>Sri Reshma Veerachamy | Academic Research Portfolio</title>
 
-<meta name="description"
-content="Academic research portfolio of Sri Reshma V., AI researcher and aspiring PhD applicant.">
+<meta name="description" content="Academic and research portfolio of Sri Reshma Veerachamy, M.E. Computer Science and Engineering, with research interests in Artificial Intelligence, NLP, LLMs and Explainable AI.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <script src="https://unpkg.com/lucide@0.468.0"></script>
 
 <style>
-
-/* =====================================
-   THEME — BURGUNDY & BLUSH PINK
-===================================== */
-
 :root {
-  --wine: #70263f;
-  --deep: #401326;
-  --dark: #30101f;
-  --rose: #b86b87;
-  --pink: #e9b8ca;
-  --blush: #f8e3eb;
-  --cream: #fff8fa;
-  --paper: #fffdfd;
-  --text: #39232e;
-  --muted: #775967;
-  --border: #eacbd7;
-
+  --burgundy: #641F38;
+  --wine: #80334F;
+  --rose: #B86B87;
+  --pink: #E9B8CA;
+  --blush: #F8E3EB;
+  --ivory: #FFF8FA;
+  --white: #FFFFFF;
+  --text: #30232A;
+  --muted: #71616A;
+  --border: #E9D8DF;
   --heading: 'Cormorant Garamond', Georgia, serif;
   --body: 'DM Sans', Arial, sans-serif;
-  --hand: 'Caveat', cursive;
-  --signature: 'Great Vibes', cursive;
 }
 
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 105px;
+  scroll-padding-top: 90px;
 }
 
 body {
-  background: var(--cream);
-  color: var(--text);
   font-family: var(--body);
+  color: var(--text);
+  background: var(--ivory);
   line-height: 1.7;
-  overflow-x: hidden;
 }
 
 a {
@@ -70,198 +59,122 @@ button {
   font: inherit;
 }
 
+.container {
+  width: min(1120px, 88%);
+  margin: auto;
+}
+
 h1, h2, h3 {
   font-family: var(--heading);
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
 h2 {
-  font-size: clamp(38px, 5vw, 58px);
-  color: var(--wine);
+  font-size: clamp(34px, 4vw, 46px);
+  color: var(--burgundy);
 }
 
 h3 {
-  font-size: 29px;
-  color: var(--wine);
+  font-size: 25px;
+  color: var(--burgundy);
 }
 
 p {
   color: var(--muted);
 }
 
-svg.lucide {
-  width: 20px;
-  height: 20px;
-  stroke-width: 1.7;
-  flex-shrink: 0;
-}
-
-::selection {
-  background: var(--pink);
-  color: var(--deep);
-}
-
 .eyebrow {
-  font-size: 11px;
-  letter-spacing: 3px;
-  font-weight: 700;
-  text-transform: uppercase;
   color: var(--rose);
+  text-transform: uppercase;
+  letter-spacing: 2.2px;
+  font-size: 11px;
+  font-weight: 700;
 }
 
-.handwritten {
-  font-family: var(--hand);
-  font-size: 29px;
-  font-weight: 600;
+.icon {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.8;
 }
 
-/* =====================================
-   NAVIGATION
-===================================== */
+/* NAVIGATION */
 
-.navbar {
+header {
   position: sticky;
   top: 0;
   z-index: 100;
+  background: rgba(255,248,250,.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
-  padding: 14px 5%;
-  background: rgba(255,248,250,.96);
-  backdrop-filter: blur(18px);
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 4px 20px rgba(64,19,38,.06);
+  gap: 20px;
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
-}
-
-.monogram {
-  width: 49px;
-  height: 49px;
-  display: grid;
-  place-items: center;
-  position: relative;
-  border-radius: 50%;
-  background: var(--wine);
-  color: var(--blush);
+  color: var(--burgundy);
   font-family: var(--heading);
-  font-size: 27px;
+  font-size: 28px;
   font-weight: 700;
-  border: 3px double var(--pink);
-  transition: transform .4s;
-}
-
-.brand:hover .monogram {
-  transform: rotate(-12deg) scale(1.08);
-}
-
-.brand-name {
-  font-family: var(--heading);
-  font-size: 23px;
-  font-weight: 700;
-  color: var(--wine);
+  letter-spacing: 1px;
 }
 
 nav {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
   gap: 5px;
 }
 
 nav a {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
+  padding: 9px 11px;
+  border-radius: 6px;
   color: var(--wine);
-  padding: 9px 12px;
-  border-radius: 25px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  transition: background .3s, transform .3s;
-}
-
-nav a svg {
-  width: 17px !important;
-  height: 17px !important;
-  transition: transform .3s;
+  transition: background .2s, color .2s;
 }
 
 nav a:hover,
 nav a.active {
   background: var(--blush);
-}
-
-nav a:hover svg {
-  transform: translateY(-3px) rotate(-12deg);
-}
-
-nav a:last-child {
-  background: var(--wine);
-  color: white;
-}
-
-nav a:last-child:hover {
-  background: var(--rose);
+  color: var(--burgundy);
 }
 
 .menu-toggle {
   display: none;
+  background: transparent;
   border: 1px solid var(--border);
-  background: var(--blush);
-  color: var(--wine);
-  border-radius: 12px;
+  color: var(--burgundy);
   padding: 9px;
+  border-radius: 6px;
   cursor: pointer;
 }
 
-/* =====================================
-   HERO — CELESTIAL RESEARCH UNIVERSE
-===================================== */
+/* HERO */
 
 .hero {
-  position: relative;
-  overflow: hidden;
-  min-height: 570px;
-  padding: 75px 8%;
-  display: flex;
+  background: var(--burgundy);
+  color: var(--white);
+  padding: 90px 0;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.55fr .8fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 35px;
-  background:
-    radial-gradient(circle at 78% 35%,
-      rgba(232,166,191,.32), transparent 32%),
-    linear-gradient(125deg,
-      var(--dark), var(--wine) 65%, #9d506e);
+  gap: 65px;
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-    radial-gradient(#e9b8ca 1px, transparent 1px);
-  background-size: 29px 29px;
-  opacity: .18;
-  pointer-events: none;
-}
-
-.hero-copy {
-  position: relative;
-  z-index: 2;
-  max-width: 650px;
-  animation: fadeUp 1s ease both;
-}
-
-.hero .handwritten {
-  color: var(--pink);
-  margin-bottom: 10px;
+.hero-inner {
+  min-width: 0;
 }
 
 .hero .eyebrow {
@@ -270,727 +183,705 @@ nav a:last-child:hover {
 }
 
 .hero h1 {
-  color: white;
-  font-size: clamp(58px, 8vw, 105px);
+  font-size: clamp(56px, 7vw, 82px);
   font-weight: 600;
-  line-height: .98;
-  letter-spacing: -2px;
+  color: var(--white);
+  letter-spacing: -.8px;
 }
 
-.hero h1 em {
+.hero h1 span {
   color: var(--pink);
 }
 
+.hero-subtitle {
+  margin-top: 12px;
+  font-size: 19px;
+  color: var(--blush);
+  font-weight: 500;
+}
+
 .hero-description {
-  margin-top: 23px;
-  color: var(--blush);
-  font-size: 18px;
-  line-height: 1.8;
+  margin-top: 22px;
+  max-width: 720px;
+  color: #F1DDE5;
+  font-size: 15px;
 }
 
-.hero-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 18px;
-}
-
-.hero-tags span {
-  border: 1px solid rgba(233,184,202,.5);
-  border-radius: 25px;
-  padding: 5px 13px;
-  font-size: 12px;
-  color: var(--blush);
-}
-
-.actions {
+.hero-links {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 25px;
+  margin-top: 30px;
 }
 
-.btn {
+.button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 9px;
-  padding: 13px 23px;
-  border-radius: 30px;
-  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 13px;
   font-weight: 700;
-  transition: transform .3s, box-shadow .3s;
+  transition: background .2s, transform .2s;
 }
 
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 22px rgba(64,19,38,.22);
+.button:hover {
+  transform: translateY(-2px);
 }
 
-.btn.primary {
+.button-light {
   background: var(--pink);
-  color: var(--deep);
+  color: var(--burgundy);
 }
 
-.btn.outline {
-  border: 1px solid var(--pink);
+.button-outline {
+  border: 1px solid #E9B8CA;
   color: white;
 }
 
-.btn.wine {
-  background: var(--wine);
+.button-outline:hover {
+  background: rgba(255,255,255,.1);
+}
+
+.button-dark {
+  background: var(--burgundy);
   color: white;
 }
 
-/* =====================================
-   ILLUSTRATED HERO ART
-===================================== */
+/* PROFILE PHOTOGRAPH */
 
-.hero-art {
-  position: relative;
-  width: 340px;
-  height: 370px;
-  flex-shrink: 0;
-  animation: float 6s ease-in-out infinite;
-}
-
-.art-orbit {
-  position: absolute;
-  inset: 12px;
-  border: 1px solid rgba(233,184,202,.5);
-  border-radius: 50%;
-}
-
-.art-orbit.inner {
-  inset: 30px;
-  border-style: dashed;
-  animation: rotate 40s linear infinite;
-}
-
-.journal-art {
-  position: absolute;
-  inset: 20px;
-  width: calc(100% - 40px);
-  height: calc(100% - 40px);
-  filter: drop-shadow(0 8px 12px rgba(48,16,31,.2));
-}
-
-.art-star,
-.art-moon,
-.art-bow,
-.art-butterfly {
-  position: absolute;
-  color: var(--pink);
-  z-index: 2;
-}
-
-.art-star {
-  top: 0;
-  right: 15px;
-  font-size: 40px;
-  animation: twinkle 3s infinite;
-}
-
-.art-moon {
-  left: 0;
-  bottom: 5px;
-  font-size: 55px;
-  animation: float 4s infinite;
-}
-
-.art-bow {
-  top: 15px;
-  left: 10px;
-  font-size: 29px;
-  animation: gentleTilt 4s infinite;
-}
-
-.art-butterfly {
-  bottom: 30px;
-  right: 0;
-  font-size: 30px;
-  animation: float 4s infinite;
-}
-
-/* =====================================
-   DECORATIVE RIBBON
-===================================== */
-
-.ribbon {
-  padding: 15px 20px;
-  background: var(--pink);
-  color: var(--wine);
+.hero-profile {
   text-align: center;
+  justify-self: center;
+}
+
+.profile-photo-frame {
+  position: relative;
+  width: 285px;
+  height: 285px;
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid var(--pink);
+  box-shadow:
+    0 0 0 7px rgba(233,184,202,.13),
+    0 16px 45px rgba(0,0,0,.20);
+  background: rgba(255,255,255,.08);
+  transition: transform .35s ease;
+}
+
+.profile-photo-frame:hover {
+  transform: translateY(-5px);
+}
+
+.profile-photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 50%;
+  border: 3px solid rgba(255,255,255,.65);
+}
+
+.profile-caption {
+  margin-top: 25px;
+  color: var(--white);
   font-family: var(--heading);
-  font-size: 22px;
-  font-weight: 700;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.profile-role {
+  color: var(--pink);
+  font-size: 12px;
   letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 3px;
 }
 
-/* =====================================
-   MAIN CONTENT
-===================================== */
+/* RESEARCH QUOTATION */
 
-.content {
-  max-width: 1200px;
-  margin: auto;
-  padding: 0 6%;
+.research-quote {
+  margin-top: 27px;
+  padding: 13px 18px;
+  border-left: 3px solid var(--pink);
+  background: rgba(255,255,255,.055);
+  border-radius: 0 4px 4px 0;
 }
 
-.content section {
-  padding: 52px 0;
+.research-quote p {
+  color: var(--blush);
+  font-family: var(--heading);
+  font-size: 23px;
+  font-style: italic;
+  line-height: 1.35;
 }
 
-.section-heading {
-  display: flex;
-  align-items: center;
-  gap: 18px;
+.research-quote span {
+  display: block;
+  margin-top: 7px;
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+/* CONTENT SECTIONS */
+
+section.content-section {
+  padding: 72px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-header {
   margin-bottom: 28px;
 }
 
-.section-icon {
-  width: 58px;
-  height: 58px;
+.section-header .eyebrow {
+  margin-bottom: 6px;
+}
+
+/* ABOUT */
+
+.about-layout {
   display: grid;
-  place-items: center;
-  background: var(--wine);
-  color: white;
-  border-radius: 19px;
-  box-shadow: 5px 5px 0 var(--pink);
-  transition: transform .3s;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 35px;
 }
 
-.section-icon svg {
-  width: 28px;
-  height: 28px;
+.about-text p {
+  margin-bottom: 15px;
+  font-size: 15px;
 }
 
-.section-heading:hover .section-icon {
-  transform: rotate(-9deg);
-}
-
-/* =====================================
-   ABOUT ME
-===================================== */
-
-.about-card {
-  position: relative;
-  display: flex;
-  gap: 25px;
-  align-items: flex-start;
-  background: var(--paper);
+.profile-details {
+  padding: 24px;
+  background: var(--white);
   border: 1px solid var(--border);
-  border-radius: 25px;
-  padding: 32px;
-  box-shadow: 0 10px 30px rgba(112,38,63,.06);
+  border-top: 4px solid var(--rose);
+  border-radius: 5px;
 }
 
-.about-symbol {
-  font-size: 60px;
+.profile-details h3 {
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.detail {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.detail:last-child {
+  border-bottom: 0;
+}
+
+.detail strong {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 1px;
   color: var(--rose);
-  line-height: 1;
-  animation: gentleTilt 5s infinite;
+  text-transform: uppercase;
 }
 
-.about-card p + p {
-  margin-top: 14px;
+.detail span {
+  font-size: 13px;
+  color: var(--text);
+  overflow-wrap: anywhere;
 }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 18px;
-}
+/* RESEARCH AREAS */
 
-.tags span,
-.category {
-  display: inline-block;
-  padding: 6px 13px;
-  border-radius: 25px;
-  background: var(--blush);
-  color: var(--wine);
-  font-size: 12px;
-  font-weight: 600;
-}
-
-/* =====================================
-   RESEARCH INTERESTS
-===================================== */
-
-.interest-grid {
+.research-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  gap: 15px;
 }
 
-.interest {
+.research-item {
   display: flex;
   align-items: center;
-  gap: 13px;
-  padding: 22px;
-  border-radius: 19px;
+  gap: 12px;
+  padding: 18px;
+  background: var(--white);
   border: 1px solid var(--border);
-  background: var(--blush);
+  border-radius: 5px;
   color: var(--wine);
+  font-size: 14px;
   font-weight: 600;
-  transition: transform .3s, box-shadow .3s;
+  transition: border-color .2s, transform .2s;
 }
 
-.interest:nth-child(even) {
-  background: #f0d3df;
+.research-item:hover {
+  border-color: var(--rose);
+  transform: translateY(-3px);
 }
 
-.interest svg {
-  width: 29px !important;
-  height: 29px !important;
+.research-item svg {
+  color: var(--rose);
+  flex-shrink: 0;
 }
 
-.interest:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 22px rgba(112,38,63,.12);
-}
-
-.interest:hover svg {
-  animation: gentleTilt .6s;
-}
-
-/* =====================================
-   PROJECT CARDS
-===================================== */
+/* PROJECTS */
 
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  gap: 20px;
 }
 
 .project-card {
-  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 25px;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  padding: 28px;
-  border: 1px solid var(--border);
-  border-radius: 24px;
-  background: var(--paper);
-  overflow: hidden;
-  transition: transform .35s, box-shadow .35s;
-}
-
-.project-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 5px;
-  background: linear-gradient(90deg, var(--wine), var(--pink));
+  transition: border-color .2s, box-shadow .2s;
 }
 
 .project-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 18px 35px rgba(112,38,63,.14);
+  border-color: var(--rose);
+  box-shadow: 0 8px 24px rgba(100,31,56,.07);
 }
 
-.project-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  margin-bottom: 18px;
-}
-
-.project-icon {
-  display: grid;
-  place-items: center;
-  width: 62px;
-  height: 62px;
-  border-radius: 19px;
-  background: var(--blush);
-  color: var(--wine);
-  transition: transform .3s;
-}
-
-.project-icon svg {
-  width: 31px !important;
-  height: 31px !important;
-}
-
-.project-card:hover .project-icon {
-  transform: rotate(-10deg) scale(1.1);
-}
-
-.number {
-  font-family: var(--heading);
-  font-size: 38px;
-  color: var(--pink);
+.project-number {
+  color: var(--rose);
+  font-size: 11px;
   font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
 }
 
 .project-card h3 {
-  margin: 14px 0 10px;
+  margin-bottom: 12px;
+  font-size: 25px;
 }
 
-.project-card > p:not(.category) {
-  margin-bottom: 16px;
+.project-card p {
+  font-size: 13px;
+  margin-bottom: 14px;
 }
 
-.project-card details {
-  width: 100%;
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
   margin-top: auto;
-  border-top: 1px solid var(--border);
-  padding-top: 14px;
+  padding-top: 10px;
 }
 
-.project-card summary {
-  cursor: pointer;
+.project-meta span {
+  font-size: 11px;
+  padding: 5px 9px;
+  background: var(--blush);
+  color: var(--burgundy);
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.project-status {
+  margin-top: 17px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  color: var(--wine);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-links {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.project-links a {
+  font-size: 12px;
   color: var(--wine);
   font-weight: 700;
 }
 
-.project-card details p {
-  margin-top: 12px;
-  font-size: 14px;
+.project-links a:hover {
+  text-decoration: underline;
 }
 
-/* =====================================
-   PUBLICATIONS
-===================================== */
+/* PUBLICATIONS */
 
-.timeline {
-  margin-left: 8px;
-  border-left: 3px solid var(--pink);
-  padding-left: 28px;
+.publication-list {
+  display: grid;
+  gap: 15px;
 }
 
-.timeline-item {
-  position: relative;
-  padding-bottom: 30px;
+.publication {
+  padding: 22px 24px;
+  background: var(--white);
+  border-left: 4px solid var(--rose);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
-.timeline-item::before {
-  content: "";
-  position: absolute;
-  left: -37px;
-  top: 6px;
-  width: 15px;
-  height: 15px;
-  border: 3px solid var(--cream);
-  border-radius: 50%;
-  background: var(--rose);
-}
-
-.year {
+.publication .year {
   color: var(--rose);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
 }
 
-.timeline-item h3 {
+.publication h3 {
+  font-size: 23px;
   margin: 5px 0;
 }
 
-/* =====================================
-   EDUCATION & CV
-===================================== */
+.publication p {
+  font-size: 13px;
+}
 
-.education-card,
-.cv-card {
+/* EDUCATION */
+
+.education-list {
+  display: grid;
+  gap: 16px;
+}
+
+.education-card {
   display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 23px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.education-icon {
+  color: var(--rose);
+  background: var(--blush);
+  padding: 12px;
+  border-radius: 5px;
+}
+
+.education-card h3 {
+  margin-bottom: 5px;
+}
+
+.education-card p {
+  font-size: 13px;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+  padding: 24px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.experience-card h3 {
+  margin-bottom: 5px;
+}
+
+.experience-card .role {
+  color: var(--wine);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.experience-card p {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* LANGUAGES */
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.language-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--rose);
+  border-radius: 5px;
+  padding: 23px;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.language-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(100,31,56,.07);
+}
+
+.language-card .language-icon {
+  color: var(--rose);
+  margin-bottom: 12px;
+}
+
+.language-card h3 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.language-card p {
+  font-size: 13px;
+}
+
+.language-level {
+  display: inline-block;
+  margin-top: 13px;
+  padding: 5px 10px;
+  background: var(--blush);
+  color: var(--burgundy);
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+/* CV */
+
+.cv-panel {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 20px;
   padding: 30px;
-  border: 1px solid var(--border);
-  border-radius: 24px;
   background: var(--blush);
+  border: 1px solid var(--border);
+  border-radius: 5px;
 }
 
-.education-card > svg {
-  width: 42px !important;
-  height: 42px !important;
-  color: var(--wine);
+.cv-panel h3 {
+  font-size: 28px;
 }
 
-.cv-card {
-  justify-content: space-between;
-  background: var(--paper);
+.cv-panel p {
+  font-size: 13px;
 }
 
-/* =====================================
-   CONTACT
-===================================== */
+/* CONTACT */
 
-.contact-card {
-  position: relative;
-  overflow: hidden;
-  padding: 55px 25px;
-  border-radius: 28px;
+.contact-panel {
+  background: var(--burgundy);
+  color: white;
   text-align: center;
-  background: linear-gradient(125deg,
-    var(--dark), var(--wine), #a65875);
+  padding: 55px 25px;
+  border-radius: 5px;
 }
 
-.contact-card h2 {
+.contact-panel h2 {
   color: white;
 }
 
-.contact-card p {
+.contact-panel p {
   color: var(--blush);
   max-width: 620px;
-  margin: 10px auto;
+  margin: 12px auto 22px;
+  font-size: 14px;
 }
 
-.contact-card .handwritten {
-  color: var(--pink);
-}
-
-.contact-card .actions {
+.contact-panel .hero-links {
   justify-content: center;
 }
 
-.contact-sparkle {
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  color: var(--pink);
-  font-size: 38px;
-  animation: twinkle 3s infinite;
-}
-
-/* =====================================
-   FOOTER
-===================================== */
+/* FOOTER */
 
 footer {
-  padding: 40px 20px;
-  text-align: center;
-  background: var(--dark);
+  background: #3C1527;
+  color: var(--blush);
+  padding: 28px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
 }
 
 footer p {
-  color: var(--pink);
-}
-
-.footer-ornament {
-  font-size: 25px;
-  letter-spacing: 8px;
-  color: var(--pink);
-}
-
-.signature {
-  font-family: var(--signature);
-  font-size: 52px;
   color: var(--blush);
-  margin: 8px 0;
-}
-
-footer .handwritten {
-  font-size: 25px;
-  margin: 10px 0;
-}
-
-.footer-small {
   font-size: 12px;
-  opacity: .8;
 }
 
-/* =====================================
-   FLOATING DECORATIONS
-===================================== */
-
-.floating-decor {
-  position: fixed;
-  inset: 0;
-  z-index: 5;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.floating-decor span {
-  position: absolute;
-  color: var(--rose);
-  opacity: .45;
-}
-
-.float-flower {
-  left: 1.5%;
-  bottom: 18%;
-  font-size: 28px;
-  animation: float 6s infinite;
-}
-
-.float-star {
-  right: 1.5%;
-  top: 40%;
-  font-size: 28px;
-  animation: twinkle 3s infinite;
-}
-
-.float-butterfly {
-  right: 2%;
-  bottom: 15%;
+.footer-brand {
+  font-family: var(--heading);
   font-size: 24px;
-  animation: float 5s infinite;
+  font-weight: 700;
 }
 
-/* =====================================
-   ANIMATIONS
-===================================== */
+/* ANIMATION */
 
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-13px); }
-}
-
-@keyframes twinkle {
-  0%, 100% {
-    opacity: .55;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.25);
-  }
-}
-
-@keyframes rotate {
-  to { transform: rotate(360deg); }
-}
-
-@keyframes gentleTilt {
-  0%, 100% { transform: rotate(0); }
-  50% { transform: rotate(-10deg); }
-}
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity .6s ease, transform .6s ease;
 }
 
 .reveal.visible {
-  animation: fadeUp .7s ease both;
+  opacity: 1;
+  transform: translateY(0);
 }
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+/* BACK TO TOP */
 
-@media (max-width: 1150px) {
-  .navbar {
-    flex-wrap: wrap;
-    justify-content: center;
+#backToTop {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: var(--burgundy);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all .3s ease;
+  z-index: 999;
+}
+
+#backToTop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#backToTop:hover {
+  background: var(--rose);
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  nav a {
+    padding: 8px;
+    font-size: 11px;
   }
 
-  .hero-art {
-    width: 260px;
-    height: 290px;
+  .hero-layout {
+    gap: 35px;
   }
 
-  .interest-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .profile-photo-frame {
+    width: 245px;
+    height: 245px;
   }
 }
 
-@media (max-width: 850px) {
-  .navbar {
-    justify-content: space-between;
-  }
-
+@media (max-width: 900px) {
   .menu-toggle {
     display: inline-flex;
   }
 
+  .navbar {
+    flex-wrap: wrap;
+  }
+
   nav {
     display: none;
+    flex-direction: column;
+    align-items: stretch;
     width: 100%;
-    padding: 8px 0;
+    padding: 8px 0 14px;
   }
 
   nav.open {
     display: flex;
   }
 
-  .hero {
-    padding: 50px 6%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
+  nav a {
+    padding: 11px;
+    font-size: 12px;
   }
 
-  .hero-art {
-    align-self: center;
-    width: 240px;
-    height: 260px;
-  }
-
-  .floating-decor {
-    display: none;
-  }
-
-  html {
-    scroll-padding-top: 85px;
-  }
-}
-
-@media (max-width: 600px) {
-  .project-grid {
+  .hero-layout {
     grid-template-columns: 1fr;
+    gap: 40px;
   }
 
-  .hero h1 {
-    font-size: clamp(54px, 13vw, 75px);
+  .hero-profile {
+    grid-row: 1;
+  }
+
+  .hero-inner {
+    text-align: center;
   }
 
   .hero-description {
-    font-size: 16px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
-  .content section {
-    padding: 32px 0;
+  .hero-links {
+    justify-content: center;
   }
 
-  .about-card,
-  .education-card,
-  .cv-card {
-    padding: 22px;
+  .research-quote {
+    text-align: left;
   }
 
-  .about-card,
-  .cv-card {
-    flex-direction: column;
-    align-items: flex-start;
+  .about-layout {
+    grid-template-columns: 1fr;
   }
 
-  .interest {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 15px;
-    font-size: 14px;
-  }
-
-  .section-icon {
-    width: 46px;
-    height: 46px;
-  }
-
-  .ribbon {
-    font-size: 17px;
+  .research-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-  outline: 3px solid var(--rose);
-  outline-offset: 4px;
+@media (max-width: 620px) {
+  .container {
+    width: 90%;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+  }
+
+  .profile-photo-frame {
+    width: 215px;
+    height: 215px;
+  }
+
+  .project-grid,
+  .research-grid,
+  .language-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section.content-section {
+    padding: 48px 0;
+  }
+
+  .cv-panel,
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .education-card {
+    padding: 17px;
+  }
+
+  #backToTop {
+    right: 18px;
+    bottom: 18px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -999,88 +890,75 @@ summary:focus-visible {
     transition: none !important;
     scroll-behavior: auto !important;
   }
-}
 
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
 </style>
 </head>
 
 <body>
 
-<!-- ===================================
-     NAVIGATION
-=================================== -->
+<header>
+  <div class="container navbar">
 
-<header class="navbar">
+    <a href="#home" class="brand">SRV</a>
 
-  <a class="brand" href="#home">
-    <span class="monogram">SR</span>
-    <span class="brand-name">Research Portfolio</span>
-  </a>
+    <button class="menu-toggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      aria-controls="main-nav">
+      <i data-lucide="menu"></i>
+    </button>
 
-  <button class="menu-toggle"
-    aria-label="Toggle navigation"
-    aria-expanded="false"
-    aria-controls="main-nav">
-    <i data-lucide="menu"></i>
-  </button>
+    <nav id="main-nav">
 
-  <nav id="main-nav" aria-label="Main navigation">
+      <a href="#home"><i data-lucide="house"></i> Home</a>
+      <a href="#about"><i data-lucide="user-round"></i> About</a>
+      <a href="#research"><i data-lucide="brain"></i> Research</a>
+      <a href="#projects"><i data-lucide="folder"></i> Projects</a>
+      <a href="#publications"><i data-lucide="book-open"></i> Publications</a>
+      <a href="#experience"><i data-lucide="briefcase-business"></i> Experience</a>
+      <a href="#education"><i data-lucide="graduation-cap"></i> Education</a>
+      <a href="#contact"><i data-lucide="mail"></i> Contact</a>
 
-    <a href="#home">
-      <i data-lucide="house"></i> Home
-    </a>
-
-    <a href="#about">
-      <i data-lucide="user-round"></i> About
-    </a>
-
-    <a href="#research">
-      <i data-lucide="brain"></i> Research
-    </a>
-
-    <a href="#projects">
-      <i data-lucide="folder-open"></i> Projects
-    </a>
-
-    <a href="#publications">
-      <i data-lucide="book-open"></i> Publications
-    </a>
-
-    <a href="#education">
-      <i data-lucide="graduation-cap"></i> Education
-    </a>
-
-    <a href="#contact">
-      <i data-lucide="mail"></i> Contact
-    </a>
-
-  </nav>
+    </nav>
+  </div>
 </header>
 
 <main>
 
-<!-- ===================================
-     HERO SECTION
-=================================== -->
+<!-- HERO -->
 
 <section class="hero" id="home">
+  <div class="container">
 
-  <div class="hero-copy">
+    <div class="hero-layout">
 
-    <p class="eyebrow">
-      Academic Research Portfolio
-    </p>
+      <div class="hero-inner">
 
-    <h1>
-      Hello, I'm<br>
-      <em>Sri Reshma Veerachamy</em>
-    </h1>
+        <p class="eyebrow">
+          Academic & Research Portfolio
+        </p>
 
-    <p class="hero-description">
-      M.E. Computer Science and Engineering<br>
-      AI Research Enthusiast · Aspiring PhD Researcher
-    </p>
-     <div class="research-quote">
+        <h1>Sri Reshma Veerachamy</h1>
+
+        <p class="hero-subtitle">
+          M.E. Computer Science and Engineering
+        </p>
+
+        <p class="hero-description">
+          Aspiring PhD researcher with interests in Artificial
+          Intelligence, Natural Language Processing, Large
+          Language Models and Explainable AI. My academic
+          work explores intelligent systems and their
+          applications across software engineering,
+          language technologies and healthcare.
+        </p>
+
+        <div class="research-quote">
           <p>
             “Stay curious. Question deeply, explore boldly,
             and never stop learning.”
@@ -1090,33 +968,22 @@ summary:focus-visible {
 
         <div class="hero-links">
 
+          <a href="#projects" class="button button-light">
+            <i data-lucide="folder-open"></i>
+            View Research
+          </a>
 
-    <div class="hero-tags">
-      <span>✧ NLP</span>
-      <span>✧ Explainable AI</span>
-      <span>✧ LLMs</span>
-      <span>✧ Multi-Agent AI</span>
-    </div>
+          <a href="CV.pdf" target="_blank"
+            rel="noopener" class="button button-outline">
+            <i data-lucide="file-text"></i>
+            Academic CV
+          </a>
 
-    <div class="actions">
+        </div>
 
-      <a class="btn primary" href="#projects">
-        <i data-lucide="folder-open"></i>
-        Explore Research
-      </a>
+      </div>
 
-      <a class="btn outline"
-        href="CV.pdf"
-        target="_blank" rel="noopener">
-        <i data-lucide="file-down"></i>
-        Academic CV
-      </a>
-
-    </div>
-
-  </div>
-
- <div class="hero-profile">
+      <div class="hero-profile">
 
         <div class="profile-photo-frame">
           <img
@@ -1131,610 +998,668 @@ summary:focus-visible {
 
     </div>
   </div>
-
-
-<div class="ribbon">
-</div>
-
-<!-- ===================================
-     MAIN CONTENT
-=================================== -->
-
-<div class="content">
+</section>
 
 <!-- ABOUT -->
 
-<section id="about" class="reveal">
+<section class="content-section reveal" id="about">
+  <div class="container">
 
-  <div class="section-heading">
-
-    <span class="section-icon">
-      <i data-lucide="user-round"></i>
-    </span>
-
-    <div>
-      <p class="eyebrow">01 / My Profile</p>
+    <div class="section-header">
+      <p class="eyebrow">01 / Profile</p>
       <h2>About Me</h2>
     </div>
 
-  </div>
+    <div class="about-layout">
 
-  <div class="about-card">
+      <div class="about-text">
 
-  
+        <p>
+          I am pursuing a Master of Engineering in Computer
+          Science and Engineering at Thiagarajar College
+          of Engineering, India, with expected completion
+          in May 2027.
+        </p>
 
-    <div>
+        <p>
+          My research interests include Artificial Intelligence,
+          Natural Language Processing, Large Language Models,
+          Explainable AI and Multi-Agent Systems.
+        </p>
 
-      <p>
-        I am pursuing an M.E. in Computer Science and
-        Engineering at Thiagarajar College of Engineering,
-        India, with an expected completion date of May 2027.
-      </p>
+        <p>
+          My academic projects explore applications of
+          language models, retrieval-augmented generation,
+          deep learning and NLP in areas including software
+          effort estimation, pharmacovigilance and sign
+          language recognition.
+        </p>
 
-      <p>
-        My research interests lie at the intersection of
-        Artificial Intelligence, Natural Language Processing,
-        Large Language Models, Explainable AI and
-        human-centred intelligent systems.
-      </p>
+        <p>
+          I also bring professional experience in software
+          testing and Agile product development. I am
+          interested in pursuing doctoral research that
+          contributes to reliable, interpretable and
+          human-centred AI systems.
+        </p>
 
-      <p>
-        With experience in software testing and collaborative
-        academic research, I aspire to pursue doctoral research
-        in trustworthy, interpretable and socially meaningful AI.
-      </p>
-
-      <div class="tags">
-        <span>Postgraduate Student</span>
-        <span>Aspiring PhD Researcher</span>
-        <span>AI Research Enthusiast</span>
       </div>
 
+      <aside class="profile-details">
+
+        <h3>Academic Profile</h3>
+
+        <div class="detail">
+          <strong>Current Degree</strong>
+          <span>M.E. Computer Science and Engineering</span>
+        </div>
+
+        <div class="detail">
+          <strong>Institution</strong>
+          <span>Thiagarajar College of Engineering</span>
+        </div>
+
+        <div class="detail">
+          <strong>Expected Completion</strong>
+          <span>May 2027</span>
+        </div>
+
+        <div class="detail">
+          <strong>CGPA</strong>
+          <span>9.35 / 10</span>
+        </div>
+
+        <div class="detail">
+          <strong>Research Direction</strong>
+          <span>Artificial Intelligence and NLP</span>
+        </div>
+
+      </aside>
+
     </div>
-
   </div>
-
 </section>
 
-<!-- RESEARCH INTERESTS -->
+<!-- RESEARCH -->
 
-<section id="research" class="reveal">
+<section class="content-section reveal" id="research">
+  <div class="container">
 
-  <div class="section-heading">
-
-    <span class="section-icon">
-      <i data-lucide="brain"></i>
-    </span>
-
-    <div>
+    <div class="section-header">
       <p class="eyebrow">02 / Research Focus</p>
       <h2>Research Interests</h2>
     </div>
 
+    <div class="research-grid">
+
+      <div class="research-item">
+        <i data-lucide="brain"></i>
+        Artificial Intelligence
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="languages"></i>
+        Natural Language Processing
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="bot"></i>
+        Large Language Models
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="lightbulb"></i>
+        Explainable AI
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="network"></i>
+        Multi-Agent Systems
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="database"></i>
+        Retrieval-Augmented Generation
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="heart-pulse"></i>
+        AI for Healthcare
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="code"></i>
+        AI in Software Engineering
+      </div>
+
+      <div class="research-item">
+        <i data-lucide="users"></i>
+        Human-Centred AI
+      </div>
+
+    </div>
   </div>
-
-  <div class="interest-grid">
-
-    <div class="interest">
-      <i data-lucide="brain"></i>
-      Artificial Intelligence
-    </div>
-
-    <div class="interest">
-      <i data-lucide="languages"></i>
-      Natural Language Processing
-    </div>
-
-    <div class="interest">
-      <i data-lucide="bot"></i>
-      Large Language Models
-    </div>
-
-    <div class="interest">
-      <i data-lucide="lightbulb"></i>
-      Explainable AI
-    </div>
-
-    <div class="interest">
-      <i data-lucide="network"></i>
-      Multi-Agent AI
-    </div>
-
-    <div class="interest">
-      <i data-lucide="heart-pulse"></i>
-      AI for Healthcare
-    </div>
-
-    <div class="interest">
-      <i data-lucide="database"></i>
-      Retrieval-Augmented Generation
-    </div>
-
-    <div class="interest">
-      <i data-lucide="users"></i>
-      Human-Centred AI
-    </div>
-
-    <div class="interest">
-      <i data-lucide="code-xml"></i>
-      AI in Software Engineering
-    </div>
-
-  </div>
-
 </section>
 
 <!-- PROJECTS -->
 
-<section id="projects" class="reveal">
+<section class="content-section reveal" id="projects">
+  <div class="container">
 
-  <div class="section-heading">
-
-    <span class="section-icon">
-      <i data-lucide="folder-open"></i>
-    </span>
-
-    <div>
-      <p class="eyebrow">03 / Research Portfolio</p>
-      <h2>Selected Projects</h2>
+    <div class="section-header">
+      <p class="eyebrow">03 / Selected Academic Work</p>
+      <h2>Research Projects</h2>
     </div>
 
+    <div class="project-grid">
+
+      <article class="project-card">
+
+        <p class="project-number">PROJECT 01</p>
+
+        <h3>
+          Explainable Multi-Agent RAG Framework for
+          Agile Software Effort Estimation
+        </h3>
+
+        <p>
+          Developed a research framework exploring
+          retrieval-augmented generation and multi-agent
+          reasoning for software effort estimation using
+          historical project information.
+        </p>
+
+        <div class="project-meta">
+          <span>Python</span>
+          <span>RAG</span>
+          <span>Llama 3.2</span>
+          <span>TF-IDF</span>
+        </div>
+
+        <div class="project-status">
+          CARE 2026 — Accepted
+        </div>
+
+        <div class="project-links">
+          <a href="projects/agile-rag/README.md">
+            Project documentation →
+          </a>
+        </div>
+
+      </article>
+
+      <article class="project-card">
+
+        <p class="project-number">PROJECT 02</p>
+
+        <h3>
+          Reddit Pharmacovigilance: Mining Unreported
+          Drug Side-Effect Signals from Patient Communities
+        </h3>
+
+        <p>
+          Investigated NLP-based methods for identifying
+          potential adverse drug event signals from
+          patient-generated online discussions and
+          comparing findings with established reports.
+        </p>
+
+        <div class="project-meta">
+          <span>NLP</span>
+          <span>SciBERT</span>
+          <span>LLaMA</span>
+          <span>FAERS</span>
+        </div>
+
+        <div class="project-status">
+          ICE2CPT 2026 — Accepted and presented
+        </div>
+
+        <div class="project-links">
+          <a href="projects/reddit-pharmacovigilance/README.md">
+            Project documentation →
+          </a>
+        </div>
+
+      </article>
+
+      <article class="project-card">
+
+        <p class="project-number">PROJECT 03</p>
+
+        <h3>
+          Live Sign Language Recognition Using
+          CNN, BiLSTM and NLP
+        </h3>
+
+        <p>
+          Developed a computer vision and sequence
+          modelling approach for Indian Sign Language
+          recognition, combining visual feature extraction
+          and language processing.
+        </p>
+
+        <div class="project-meta">
+          <span>CNN</span>
+          <span>BiLSTM</span>
+          <span>MediaPipe</span>
+          <span>CTC</span>
+        </div>
+
+        <div class="project-status">
+          ICONCEPT 2026 — Accepted and presented
+        </div>
+
+        <div class="project-links">
+          <a href="projects/sign-language-recognition/README.md">
+            Project documentation →
+          </a>
+        </div>
+
+      </article>
+
+      <article class="project-card">
+
+        <p class="project-number">PROJECT 04</p>
+
+        <h3>
+          AI-Powered Conversational Chatbots
+          for Mental Wellbeing
+        </h3>
+
+        <p>
+          A literature survey examining conversational
+          AI for mental wellbeing, including multimodal
+          emotion recognition, voice interaction,
+          privacy and ethical considerations.
+        </p>
+
+        <div class="project-meta">
+          <span>Conversational AI</span>
+          <span>LLMs</span>
+          <span>Healthcare AI</span>
+        </div>
+
+        <div class="project-status">
+          Manuscript submitted
+        </div>
+
+      </article>
+
+    </div>
   </div>
-
-  <div class="project-grid">
-
-    <!-- PROJECT 01 -->
-
-    <article class="project-card">
-
-      <div class="project-top">
-        <span class="project-icon">
-          <i data-lucide="network"></i>
-        </span>
-        <span class="number">01</span>
-      </div>
-
-      <p class="category">LLM · RAG · XAI</p>
-
-      <h3>
-        Explainable Multi-Agent RAG Framework
-        for Agile Software Effort Estimation
-      </h3>
-
-      <p>
-        A retrieval-augmented multi-agent framework
-        exploring explainable software effort estimation
-        using historical project information.
-      </p>
-
-      <div class="tags">
-        <span>Python</span>
-        <span>Llama 3.2</span>
-        <span>RAG</span>
-      </div>
-
-      <details>
-        <summary>Explore project</summary>
-        <p>
-          The framework combines historical project retrieval
-          with language-model-based reasoning. A TF-IDF
-          and Ridge regression baseline supports evaluation
-          using effort estimation metrics.
-        </p>
-        <p>Conference: CARE 2026 — Accepted.</p>
-      </details>
-
-    </article>
-
-    <!-- PROJECT 02 -->
-
-    <article class="project-card">
-
-      <div class="project-top">
-        <span class="project-icon">
-          <i data-lucide="heart-pulse"></i>
-        </span>
-        <span class="number">02</span>
-      </div>
-
-      <p class="category">NLP · Healthcare</p>
-
-      <h3>
-        Reddit Pharmacovigilance:
-        Mining Drug Side-Effect Signals
-      </h3>
-
-      <p>
-        Exploring NLP techniques to identify potential
-        adverse drug event signals from patient
-        discussions in online communities.
-      </p>
-
-      <div class="tags">
-        <span>NLP</span>
-        <span>SciBERT</span>
-        <span>LLaMA</span>
-      </div>
-
-      <details>
-        <summary>Explore project</summary>
-        <p>
-          The study investigates patient-generated text,
-          language model processing and comparison with
-          FAERS reports to explore potential safety signals.
-        </p>
-        <p>Conference: ICE2CPT 2026 — Accepted and presented.</p>
-      </details>
-
-    </article>
-
-    <!-- PROJECT 03 -->
-
-    <article class="project-card">
-
-      <div class="project-top">
-        <span class="project-icon">
-          <i data-lucide="hand"></i>
-        </span>
-        <span class="number">03</span>
-      </div>
-
-      <p class="category">Deep Learning · Vision</p>
-
-      <h3>
-        Live Sign Language Recognition
-        Using CNN, BiLSTM and NLP
-      </h3>
-
-      <p>
-        A computer vision and language processing
-        framework for Indian Sign Language recognition.
-      </p>
-
-      <div class="tags">
-        <span>CNN</span>
-        <span>BiLSTM</span>
-        <span>MediaPipe</span>
-      </div>
-
-      <details>
-        <summary>Explore project</summary>
-        <p>
-          The system combines visual feature extraction,
-          temporal modelling and language processing.
-          It achieved 93.6% accuracy on a balanced
-          35-word subset.
-        </p>
-        <p>Conference: ICONCEPT 2026 — Accepted and presented.</p>
-      </details>
-
-    </article>
-
-    <!-- PROJECT 04 -->
-
-    <article class="project-card">
-
-      <div class="project-top">
-        <span class="project-icon">
-          <i data-lucide="messages-square"></i>
-        </span>
-        <span class="number">04</span>
-      </div>
-
-      <p class="category">Conversational AI</p>
-
-      <h3>
-        AI-Powered Conversational Chatbots
-        for Mental Wellbeing
-      </h3>
-
-      <p>
-        A comprehensive literature survey examining
-        conversational AI, emotional wellbeing,
-        privacy and responsible design.
-      </p>
-
-      <div class="tags">
-        <span>Chatbots</span>
-        <span>LLMs</span>
-        <span>Healthcare AI</span>
-      </div>
-
-      <details>
-        <summary>Explore project</summary>
-        <p>
-          The survey examines over 50 research papers,
-          covering emotion recognition, multimodal
-          interaction, ethical considerations and
-          clinical validation.
-        </p>
-        <p>Manuscript status: Submitted.</p>
-      </details>
-
-    </article>
-
-  </div>
-
 </section>
 
 <!-- PUBLICATIONS -->
 
-<section id="publications" class="reveal">
+<section class="content-section reveal" id="publications">
+  <div class="container">
 
-  <div class="section-heading">
-
-    <span class="section-icon">
-      <i data-lucide="book-open"></i>
-    </span>
-
-    <div>
-      <p class="eyebrow">04 / Academic Outputs</p>
+    <div class="section-header">
+      <p class="eyebrow">04 / Academic Contributions</p>
       <h2>Publications & Conferences</h2>
     </div>
 
+    <div class="publication-list">
+
+      <article class="publication">
+        <p class="year">2026 · ICE2CPT</p>
+        <h3>
+          Reddit Pharmacovigilance: Mining Unreported
+          Drug Side-Effect Signals from Patient Communities
+        </h3>
+        <p>Accepted and presented.</p>
+      </article>
+
+      <article class="publication">
+        <p class="year">2026 · ICONCEPT</p>
+        <h3>
+          Live Sign Language Recognition Using
+          CNN, BiLSTM and NLP for Indian Sign Language
+        </h3>
+        <p>Accepted and presented.</p>
+      </article>
+
+      <article class="publication">
+        <p class="year">2026 · CARE</p>
+        <h3>
+          Explainable Multi-Agent RAG Framework
+          for Agile Software Effort Estimation
+        </h3>
+        <p>Accepted.</p>
+      </article>
+
+    </div>
+
+    <p style="font-size:12px; margin-top:18px;">
+      Publication indexing and proceedings links will be
+      added when officially available.
+    </p>
+
   </div>
+</section>
 
-  <div class="timeline">
+<!-- EXPERIENCE -->
 
-    <div class="timeline-item">
-      <p class="year">2026 · ICE2CPT</p>
-      <h3>Reddit Pharmacovigilance</h3>
-      <p>Accepted and presented</p>
+<section class="content-section reveal" id="experience">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">05 / Professional Background</p>
+      <h2>Experience</h2>
     </div>
 
-    <div class="timeline-item">
-      <p class="year">2026 · ICONCEPT</p>
-      <h3>Live Sign Language Recognition</h3>
-      <p>Accepted and presented</p>
-    </div>
+    <article class="experience-card">
 
-    <div class="timeline-item">
-      <p class="year">2026 · CARE</p>
-      <h3>Explainable Multi-Agent RAG Framework</h3>
-      <p>Accepted</p>
-    </div>
+      <h3>Senior Test Engineer</h3>
+
+      <p class="role">
+        Ideelit Software LLP | May 2024 – August 2025
+      </p>
+
+      <p>
+        Worked on manual and automated software testing,
+        including functional, regression and exploratory
+        testing. Used Playwright for test automation and
+        Jira within Agile development workflows.
+      </p>
+
+    </article>
+
+    <article class="experience-card">
+
+      <h3>Product Owner / Business Analyst Intern</h3>
+
+      <p class="role">
+        Priga Solutions | January 2023 – August 2023
+      </p>
+
+      <p>
+        Supported Agile project coordination, requirements
+        activities and team testing. Received a Best
+        Employee Award during the internship.
+      </p>
+
+    </article>
+
+    <article class="experience-card">
+
+      <h3>Teaching Intern</h3>
+
+      <p class="role">
+        Thiagarajar College of Engineering | August 2026 – Current
+      </p>
+
+      <p>
+        Academic teaching and educational content
+        development activities.
+      </p>
+
+    </article>
 
   </div>
-
 </section>
 
 <!-- EDUCATION -->
 
-<section id="education" class="reveal">
+<section class="content-section reveal" id="education">
+  <div class="container">
 
-  <div class="section-heading">
-
-    <span class="section-icon">
-      <i data-lucide="graduation-cap"></i>
-    </span>
-
-    <div>
-      <p class="eyebrow">05 / Academic Journey</p>
+    <div class="section-header">
+      <p class="eyebrow">06 / Academic Background</p>
       <h2>Education</h2>
     </div>
 
-  </div>
+    <div class="education-list">
 
-  <div class="education-card">
+      <article class="education-card">
 
-    <i data-lucide="graduation-cap"></i>
+        <span class="education-icon">
+          <i data-lucide="graduation-cap"></i>
+        </span>
 
-    <div>
+        <div>
+          <h3>M.E. Computer Science and Engineering</h3>
+          <p>Thiagarajar College of Engineering, India</p>
+          <p>Expected completion: May 2027</p>
+          <p>CGPA: 9.35 / 10</p>
+        </div>
 
-      <h3>M.E. Computer Science and Engineering</h3>
+      </article>
 
-      <p>Thiagarajar College of Engineering, India</p>
-      <p>Expected completion: May 2027</p>
+      <article class="education-card">
 
-      <div class="tags">
-        <span>CGPA: 9.35 / 10</span>
-        <span>English-taught</span>
-      </div>
+        <span class="education-icon">
+          <i data-lucide="book-open"></i>
+        </span>
 
-    </div>
+        <div>
+          <h3>B.Tech Information Technology</h3>
+          <p>Kamaraj College of Engineering and Technology, India</p>
+          <p>CGPA: 8.71 / 10</p>
+        </div>
 
-  </div>
-
-  <br>
-
-  <div class="education-card">
-
-    <i data-lucide="book-open"></i>
-
-    <div>
-
-      <h3>B.Tech Information Technology</h3>
-
-      <p>Undergraduate Degree</p>
-
-      <div class="tags">
-        <span>CGPA: 8.71 / 10</span>
-      </div>
+      </article>
 
     </div>
-
   </div>
+</section>
 
+<!-- LANGUAGES -->
+
+<section class="content-section reveal" id="languages">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="eyebrow">07 / Communication</p>
+      <h2>Languages</h2>
+      <p>
+        Language proficiency and ongoing learning.
+      </p>
+    </div>
+
+    <div class="language-grid">
+
+      <article class="language-card">
+
+        <div class="language-icon">
+          <i data-lucide="languages"></i>
+        </div>
+
+        <h3>Tamil</h3>
+        <p>Native language</p>
+        <span class="language-level">NATIVE PROFICIENCY</span>
+
+      </article>
+
+      <article class="language-card">
+
+        <div class="language-icon">
+          <i data-lucide="message-circle"></i>
+        </div>
+
+        <h3>English</h3>
+        <p>Self-assessed B2 proficiency</p>
+        <span class="language-level">UPPER-INTERMEDIATE</span>
+
+      </article>
+
+      <article class="language-card">
+
+        <div class="language-icon">
+          <i data-lucide="book-open"></i>
+        </div>
+
+        <h3>German</h3>
+        <p>Currently learning</p>
+        <span class="language-level">BEGINNER</span>
+
+      </article>
+
+    </div>
+  </div>
 </section>
 
 <!-- CV -->
 
-<section id="cv" class="reveal">
+<section class="content-section reveal" id="cv">
+  <div class="container">
 
-  <div class="cv-card">
+    <div class="cv-panel">
 
-    <div>
+      <div>
+        <p class="eyebrow">08 / Curriculum Vitae</p>
+        <h3>Academic CV</h3>
+        <p>
+          Detailed academic background, research work,
+          technical skills and professional experience.
+        </p>
+      </div>
 
-      <p class="eyebrow">06 / Curriculum Vitae</p>
-      <h2>Academic CV</h2>
-
-      <p>
-        Explore my academic background, research,
-        technical skills and professional experience.
-      </p>
+      <a href="CV.pdf" target="_blank" rel="noopener"
+        class="button button-dark">
+        <i data-lucide="file-text"></i>
+        View Academic CV
+      </a>
 
     </div>
-
-    <a class="btn wine"
-      href="CV.pdf"
-      target="_blank" rel="noopener">
-
-      <i data-lucide="file-down"></i>
-      View CV
-
-    </a>
-
   </div>
-
 </section>
 
 <!-- CONTACT -->
 
-<section id="contact" class="reveal">
+<section class="content-section reveal" id="contact">
+  <div class="container">
 
-  <div class="contact-card">
+    <div class="contact-panel">
 
-    <span class="contact-sparkle">✧</span>
+      <p class="eyebrow">Academic Communication</p>
 
-  
+      <h2>Contact</h2>
 
-    <h2>Get in Touch</h2>
+      <p>
+        I welcome academic discussions, research
+        collaborations and enquiries regarding
+        doctoral research opportunities.
+      </p>
 
-    <p>
-      Open to PhD opportunities, academic collaborations
-      and meaningful research discussions.
-    </p>
+      <div class="hero-links">
 
-    <div class="actions">
+        <a class="button button-light"
+          href="mailto:srireshmaveerachamy@gmail.com">
+          <i data-lucide="mail"></i>
+          Email
+        </a>
 
-      <a class="btn primary"
-        href="mailto:srireshmaveerachamy@gmail.com">
+        <a class="button button-outline"
+          href="https://github.com/srireshma02"
+          target="_blank" rel="noopener">
+          <i data-lucide="github"></i>
+          GitHub
+        </a>
 
-        <i data-lucide="mail"></i>
-        Email Me
-
-      </a>
-
-      <a class="btn outline"
-        href="https://github.com/srireshma02"
-        target="_blank" rel="noopener">
-
-        <i data-lucide="github"></i>
-        GitHub
-
-      </a>
-
-         <a class="btn-outline"
+        <a class="button button-outline"
           href="https://www.linkedin.com/"
           target="_blank" rel="noopener">
-           
           <i data-lucide="linkedin"></i>
           LinkedIn
         </a>
 
+      </div>
 
     </div>
 
   </div>
-
 </section>
-
-</div>
 
 </main>
 
-
-
 <footer>
+  <div class="container footer-inner">
 
-  <p class="signature">Sri Reshma Veerachamy</p>
+    <div class="footer-brand">Sri Reshma Veerachamy</div>
+   <p class="handwritten">
+       Thank you for visiting my research journal ♡
+     </p>
+    <p>
+      Academic Research Portfolio ·
+      <span id="year"></span>
+    </p>
 
-  <p>
-    Research · Curiosity · Creativity
-  </p>
-
-  <p class="handwritten">
-    Thank you for visiting my research portfolio ♡
-  </p>
-
-  <p class="footer-small">
-    © <span id="year"></span> Sri Reshma V.
-  </p>
-
+  </div>
 </footer>
 
-<!-- ===================================
-     JAVASCRIPT
-=================================== -->
+<!-- BACK TO TOP -->
+
+<button id="backToTop" aria-label="Back to top">
+  ↑
+</button>
 
 <script>
 
-// Load navigation and section icons
+// Icon rendering
 
 if (window.lucide) {
   lucide.createIcons();
 }
 
-// Current year
+// Footer year
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
-// Mobile navigation
+// Mobile menu
 
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.getElementById("main-nav");
 
 menuButton.addEventListener("click", () => {
-
-  const isOpen = nav.classList.toggle("open");
-
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-
+  const open = nav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(open));
 });
 
 document.querySelectorAll("nav a").forEach(link => {
-
   link.addEventListener("click", () => {
-
     nav.classList.remove("open");
-
     menuButton.setAttribute("aria-expanded", "false");
-
-    document.querySelectorAll("nav a").forEach(a => {
-      a.classList.remove("active");
-    });
-
-    link.classList.add("active");
-
   });
-
 });
 
-// Gentle scroll animations
+// Scroll reveal
 
 if ("IntersectionObserver" in window) {
-
   const observer = new IntersectionObserver(entries => {
-
     entries.forEach(entry => {
-
       if (entry.isIntersecting) {
-
         entry.target.classList.add("visible");
         observer.unobserve(entry.target);
-
       }
-
     });
-
   }, { threshold: 0.08 });
 
   document.querySelectorAll(".reveal").forEach(section => {
     observer.observe(section);
   });
-
+} else {
+  document.querySelectorAll(".reveal").forEach(section => {
+    section.classList.add("visible");
+  });
 }
+
+// Back to top
+
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("show", window.scrollY > 300);
+});
+
+backToTop.addEventListener("click", () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
 
 </script>
 
